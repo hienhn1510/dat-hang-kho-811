@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quy trình thu mua kho 811</title>
+<meta name="claude:search" content="Trang học quy trình thu mua của kho bán hàng với mô hình 3D hai luồng trả trước và công nợ. Người xem xoay mô hình, bấm từng bước để đọc ai làm, khi nào, chứng từ và góp ý, rồi ghi chú riêng. Kèm bảng góp ý lọc theo mức ưu tiên. Giống một bản vẽ quy trình kiểu sa bàn.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e6e0,#141413);--pan:light-dark(#fbfaf6,#1d1d1b);--ink:light-dark(#1b1c1b,#ecebe4);--mut:light-dark(#5d605c,#a4a69f);--ln:light-dark(#d2d0c7,#393934);--brick:light-dark(#bf4526,#e2704f);--floor:light-dark(#f2efe6,#262623);--pre:light-dark(#7a5bc4,#a48ae6);--deb:light-dark(#2c7cc0,#62aee8);--sh:light-dark(#8d8f89,#6e706a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+button,textarea{font:inherit;color:inherit}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.band{padding:clamp(20px,3vw,40px) max(4vw,14px) 10px;max-width:1300px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.08;margin:0 0 8px;font-weight:800}
+.sub{color:var(--mut);max-width:72ch;margin:0}
+.kpi{display:flex;flex-wrap:wrap;gap:10px 28px;margin:16px 0 0}
+.kpi div{border-top:3px solid var(--ink);padding-top:6px}
+.kpi b{display:block;font-size:24px;font-weight:800;line-height:1.1}
+.kpi span{color:var(--mut);font-size:13px}
+</style>
+<header class="band">
+<h1>Quy trình thu mua kho 811</h1>
+<p class="sub">Bước 0–3 làm chung, sau đó tách hai luồng. Trả trước thì chuyển tiền ngay sau khi PO được duyệt. Công nợ thì nhận hàng, đối chiếu xong mới trả. Cả hai luồng cần thêm bước nhập tồn KiotViet.</p>
+<div class="kpi">
+<div><b>2 luồng</b><span>trả trước · công nợ</span></div>
+<div><b>1 bước mới</b><span>nhập tồn KiotViet</span></div>
+<div><b>17 góp ý</b><span>6 ưu tiên cao</span></div>
+</div>
+</header>
+
+<style>
+.org{max-width:1300px;margin:0 auto;padding:6px max(4vw,14px) 20px}
+.org h2{font-size:24px;margin:10px 0 4px}.org>p{margin:0 0 10px;color:var(--mut);font-size:14px}
+.rule{background:var(--pan);border-left:4px solid var(--brick);padding:10px 14px;margin:0 0 12px;font-size:15px}
+.org table{width:100%;border-collapse:collapse;font-size:14px}
+.org th{text-align:left;color:var(--mut);font-weight:600;border-bottom:1px solid var(--ln);padding:8px}
+.org td{border-bottom:1px solid var(--ln);padding:8px;vertical-align:top}
+.org td:first-child{white-space:nowrap}
+.org tr.ok td{color:var(--mut)}
+.org input[type=checkbox]{width:22px;height:22px;accent-color:var(--brick);cursor:pointer}
+.org h3{font-size:18px;margin:18px 0 6px}
+</style>
+<section class="org">
+<h2>Các bước nguyên bản (bản dự thảo 15/12/2026)</h2>
+<p>Chép đúng theo bảng gốc, chưa sửa theo góp ý. Tick ô "Đã kiểm" khi anh đối chiếu xong từng dòng; dấu tick lưu trên trình duyệt này.</p>
+<div class="rule"><b>Nguyên tắc:</b> tiền trả từ TK Hộ kinh doanh · hàng nhập kho 811 · chứng từ tên Hộ kinh doanh · KHÔNG trả chéo từ TK Công ty · người đặt mua, người duyệt / chi tiền, người kiểm đếm là 3 người khác nhau · mã PO ghi trên mọi chứng từ · làm hết trên PRESS, không làm trên KiotViet.</div>
+<div class="card"><table class="stack"><thead><tr><th>Đã kiểm</th><th>Bước</th><th>Việc</th><th>Làm gì</th><th>Ai làm</th><th>Khi nào / điều kiện</th><th>Chứng từ / kết quả</th></tr></thead><tbody id="ob"></tbody></table></div>
+<h3>Câu hỏi chờ ý kiến (bảng gốc)</h3>
+<div class="card"><table class="stack"><thead><tr><th>Đã kiểm</th><th>STT</th><th>Nội dung</th><th>Đề xuất hiện tại</th><th>Ai trả lời</th></tr></thead><tbody id="oq"></tbody></table></div>
+</section>
+
+<style>
+.wrap{max-width:1300px;margin:0 auto;padding:10px max(4vw,14px) 30px}
+.view{background:var(--pan);border:1px solid var(--ln);border-radius:14px;overflow:hidden}
+.bar{padding:14px 18px 0;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:flex-start}
+.bar h2{margin:0;font-size:21px}.bar p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font-weight:600;font-size:14px;border:1px solid var(--ln);background:var(--pan);border-radius:9px;padding:8px 12px;min-height:44px;cursor:pointer}
+.tools button.on{background:var(--brick);border-color:var(--brick);color:#fff}
+.scene{height:clamp(340px,52vw,560px);perspective:1600px;position:relative;overflow:hidden;cursor:grab;touch-action:none}
+.scene:active{cursor:grabbing}
+.world{position:absolute;left:50%;top:50%;width:1000px;height:560px;margin:-280px 0 0 -500px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.world.drag{transition:none}
+.flr{position:absolute;inset:0;background:var(--floor);border:1px solid var(--ln);border-radius:16px}
+.lane{position:absolute;left:240px;width:740px;height:150px;border-radius:12px;opacity:.16}
+.lt{position:absolute;font-weight:800;font-size:22px}
+.ar{position:absolute;font-size:26px;color:var(--mut);font-weight:700}
+.bx{position:absolute;transform-style:preserve-3d;cursor:pointer;transition:opacity .3s}
+.bx i{position:absolute;display:block;background:var(--c);border:1px solid rgba(0,0,0,.18)}
+.bx .tp{inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font:700 15px/1.2 "Be Vietnam Pro",sans-serif;color:#fff;padding:6px;font-style:normal}
+.bx .fr{filter:brightness(.78)}.bx .sd{filter:brightness(.62)}
+.bx.new i{background:transparent;border:2px dashed var(--ink)}
+.bx.new .tp{color:var(--ink);background:color-mix(in srgb,var(--pan) 80%,transparent)}
+.bx.sel .tp{outline:4px solid var(--brick);outline-offset:-4px}
+.bx.dim{opacity:.18}
+.info{border-top:1px solid var(--ln);padding:14px 18px 18px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+.info h3{margin:0 0 6px;font-size:19px;color:var(--brick)}
+.info dl{margin:0;display:grid;grid-template-columns:7.5em 1fr;gap:4px 10px;font-size:15px}
+.info dt{color:var(--mut)}.info dd{margin:0}
+.gy{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--brick);background:var(--floor);font-size:15px}
+.info label{font-weight:700;font-size:14px;display:block;margin-bottom:4px}
+.info textarea{width:100%;min-height:130px;font-size:16px;padding:10px;border:1px solid var(--ln);border-radius:9px;background:var(--floor);resize:vertical}
+.hint{color:var(--mut);font-size:13px}
+@media(max-width:700px){.info{grid-template-columns:1fr}}
+</style>
+<main class="wrap">
+<section class="view">
+<div class="bar"><div><h2>Mô hình 3D hai luồng</h2><p>Kéo để xoay, bấm vào một khối để xem chi tiết và ghi chú.</p></div>
+<div class="tools" id="tools">
+<button data-v="all" class="on">Cả hai</button><button data-v="pre">Trả trước</button><button data-v="deb">Công nợ</button>
+<button data-r="-30" aria-label="Xoay trái">⟲</button><button data-r="30" aria-label="Xoay phải">⟳</button><button data-r="0">Đặt lại</button>
+</div></div>
+<div class="scene" id="scene"><div class="world" id="world"><div class="flr"></div></div></div>
+<div class="info">
+<div id="det"></div>
+<div><label for="note">Ghi chú của anh cho bước này</label><textarea id="note" placeholder="Gõ ghi chú, tự lưu trên máy này"></textarea><p class="hint" id="saved">Ghi chú chỉ lưu trên trình duyệt này.</p></div>
+</div>
+</section>
+</main>
+
+<style>
+.sec{max-width:1300px;margin:0 auto;padding:6px max(4vw,14px) 30px}
+.sec h2{font-size:24px;margin:10px 0 6px}
+.flt{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.flt button{font-weight:600;font-size:14px;border:1px solid var(--ln);background:var(--pan);border-radius:9px;padding:8px 12px;min-height:44px;cursor:pointer}
+.flt button.on{background:var(--ink);color:var(--pan)}
+.card{background:var(--pan);border:1px solid var(--ln);border-radius:14px;padding:6px 12px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--mut);font-weight:600;border-bottom:1px solid var(--ln);padding:8px}
+td{border-bottom:1px solid var(--ln);padding:8px;vertical-align:top}
+.pr{font-weight:700;font-size:13px;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.pr.c{background:var(--brick);color:#fff}.pr.t{background:var(--floor);border:1px solid var(--ln)}.pr.h{color:var(--mut)}
+#all li{margin:0 0 8px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut)}}
+</style>
+<section class="sec">
+<h2>17 góp ý cho hai bảng</h2>
+<div class="flt" id="flt"><button data-f="all" class="on">Tất cả</button><button data-f="Cao">Ưu tiên cao</button><button data-f="A">Bảng A – các bước</button><button data-f="B">Bảng B – câu hỏi</button></div>
+<div class="card"><table class="stack"><thead><tr><th>#</th><th>Vị trí</th><th>Ưu tiên</th><th>Vấn đề</th><th>Đề xuất</th><th>Người chốt</th></tr></thead><tbody id="tb"></tbody></table></div>
+</section>
+<section class="sec">
+<h2>Tất cả ghi chú của anh</h2>
+<div class="tools"><button id="cp">Sao chép tất cả ghi chú</button></div>
+<ul id="all"></ul>
+</section>
+
+<script>
+{
+const S=[
+{id:'s0',ln:'sh',t:'B0 → B3',n:'B0–B3 làm chung',x:30,y:150,w:180,d:260,h:110,who:'Kế toán (NCC) · Quản lý (khảo sát giá, lập PO) · KT trưởng + Giám đốc (duyệt)',when:'Trước khi chuyển tiền hoặc đặt hàng',doc:'Hồ sơ NCC, báo giá, PO đã duyệt',gy:'Bước 3 chưa rõ ai duyệt. Ngưỡng 5 triệu lặp ở B1 và B3. B0 và câu 2 mâu thuẫn ai gọi xác nhận NCC.'},
+{id:'p1',ln:'pre',t:'B4 Chuyển tiền',x:270,y:105,who:'KT kiểm TK NCC, làm QR · Chủ HKD chuyển',when:'11:00–14:00, Thứ 2 – Chủ nhật',doc:'Bill chuyển khoản',gy:'Chỉ làm QR khi PO đã duyệt và số tiền khớp PO. Cần ghi người chuyển thay khi Chủ HKD vắng.'},
+{id:'p2',ln:'pre',t:'B5 Ảnh CK',x:410,y:105,who:'PRESS tự động',when:'Sau khi chuyển tiền',doc:'Ảnh màn hình CK trong hồ sơ PO',gy:'PO "chờ CK" quá 2 ngày thì kế toán nhắc trong nhóm Zalo.'},
+{id:'p3',ln:'pre',t:'B6 Nhận hàng',x:550,y:105,who:'Người nhận hàng kho 811 (chờ câu 4)',when:'Khi hàng về',doc:'Phiếu giao ký nhận, chuyển KT ngay',gy:'Chọn 1 nhân viên kho 811 có tên cụ thể, không phải Quản lý đã lập PO.'},
+{id:'p4',ln:'pre',nw:1,t:'Nhập tồn KiotViet',x:690,y:105,who:'Chưa có – cần chốt',when:'Ngay sau B6',doc:'Phiếu nhập KiotViet (Kho bán hàng)',gy:'Bước mới đề xuất: kho 811 bán theo tồn KiotViet, không nhập thì tồn sai.'},
+{id:'p5',ln:'pre',t:'B7 Đối chiếu',x:830,y:105,who:'Kế toán',when:'Sau khi nhận hàng',doc:'Hóa đơn / chứng từ tên Hộ kinh doanh',gy:'Tiền đã trả rồi, nên lệch thì xử lý theo câu 5: trừ đơn sau hoặc hoàn tiền.'},
+{id:'c1',ln:'deb',t:'B6 Nhận hàng',x:270,y:345,who:'Người nhận hàng kho 811 (chờ câu 4)',when:'Khi hàng về',doc:'Phiếu giao ký nhận',gy:'Như luồng trả trước: 1 nhân viên kho 811 có tên cụ thể.'},
+{id:'c2',ln:'deb',nw:1,t:'Nhập tồn KiotViet',x:410,y:345,who:'Chưa có – cần chốt',when:'Ngay sau B6',doc:'Phiếu nhập KiotViet (Kho bán hàng)',gy:'Bước mới đề xuất, dùng chung quy định với luồng trả trước.'},
+{id:'c3',ln:'deb',t:'B7 Đối chiếu',x:550,y:345,who:'Kế toán',when:'Sau khi nhận hàng',doc:'Hóa đơn, lưu theo mã PO',gy:'Lệch thì liên hệ NCC, chưa trả phần lệch.'},
+{id:'c4',ln:'deb',t:'B8 Công nợ',x:690,y:345,who:'Anh Đoài',when:'Hàng mua công nợ; đối chiếu hằng tháng',doc:'Sổ công nợ NCC',gy:'Anh Đoài ở chi nhánh trung tâm. Đề xuất: chị Loan hoặc KT kho 811 theo dõi hằng ngày, anh Đoài đối chiếu hằng tháng.'},
+{id:'c5',ln:'deb',t:'B4 + B5 Trả tiền',x:830,y:345,who:'KT làm QR · Chủ HKD chuyển · PRESS gắn ảnh',when:'Trước hạn thanh toán',doc:'Bill CK gắn vào PO',gy:'Chỉ trả phần đã đối chiếu khớp.'}];
+const G=[
+[1,'A','Toàn bảng','Cao','Trả trước và công nợ chung 1 thứ tự; "chưa trả phần lệch" không làm được với hàng trả trước','Tách thành 2 luồng','Giám đốc'],
+[2,'A','Sau B6','Cao','Thiếu bước nhập tồn KiotViet','Nhập tồn vẫn bắt buộc; ghi ai nhập, trong mấy giờ','Kho 811'],
+[3,'A','Bước 3','Cao','Chưa rõ người duyệt PO','Chốt 1 người duyệt trước khi chạy','Anh Đoài'],
+[4,'A','Bước 1 và 3','Trung bình','Ngưỡng 5 triệu lặp; chưa rõ trước/sau thuế; chưa cấm chia nhỏ đơn','B1 chỉ nói báo giá; cộng dồn đơn cùng NCC trong 7 ngày','Giám đốc'],
+[5,'A','Bước 0 và câu 2','Trung bình','Mâu thuẫn ai gọi xác nhận NCC','Chọn 1 người','Anh Đoài'],
+[6,'A','Bước 4','Trung bình','Chưa ràng buộc PO đã duyệt; chưa có người thay','Chỉ làm QR khi PO đã duyệt, khớp tiền; ghi người thay','Chị Loan'],
+[7,'A','Bước 5','Thấp','PO "chờ CK" không có hạn nhắc','Quá 2 ngày thì nhắc trong nhóm Zalo','Chị Loan'],
+[8,'A','Bước 8','Trung bình','Anh Đoài theo dõi hằng ngày có thể không tiện','Chị Loan hoặc KT 811 theo dõi; anh Đoài đối chiếu tháng','Anh Đoài'],
+[9,'A','Bước 9','Thấp','"Mua lẻ" chưa định nghĩa','Ghi rõ dưới bao nhiêu tiền, bill dạng gì','Anh Đoài'],
+[10,'B','Cách viết','Trung bình','Nhiều ô "Chưa có" nên trả lời chậm','Viết sẵn đề xuất để họ chỉ cần đồng ý hoặc sửa','Kho 811'],
+[11,'B','Câu 1, 3, 4, 5','Trung bình','2 người cùng trả lời, dễ ra 2 ý','Mỗi câu 1 người chốt','Giám đốc'],
+[12,'B','Câu 3','Cao','Ai là KT trưởng duyệt PO HKD','Anh Đoài duyệt; ủy quyền chị Loan đơn dưới 5 triệu','Anh Đoài'],
+[13,'B','Câu 4','Cao','Ai kiểm đếm ở kho 811','1 nhân viên kho 811 có tên, không phải Quản lý lập PO','Kho 811'],
+[14,'B','Câu 5','Trung bình','Hàng trả trước thiếu/lỗi','Mặc định trừ đơn sau; hoàn tiền nếu NCC ngừng giao hoặc lệch lớn; hạn 7 ngày','Chị Loan'],
+[15,'B','Câu 6','Trung bình','Đơn gấp','Bỏ B1 nhưng không bỏ duyệt; bổ sung chứng từ trong 2 ngày; trần 2 triệu','Anh Đoài'],
+[16,'B','Câu 7','Trung bình','Ngưỡng tiền trước hay sau thuế','Tính trên tổng thanh toán gồm thuế GTGT','Anh Đoài'],
+[17,'B','Câu 8','Cao','Chứng từ HKD tùy cách khai thuế','Anh Đoài chốt một mình','Anh Đoài']];
+const col={sh:'var(--sh)',pre:'var(--pre)',deb:'var(--deb)'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const W=document.getElementById('world'),sc=document.getElementById('scene');
+let notes={};try{notes=JSON.parse(localStorage.getItem('kas811-notes')||'{}')}catch(e){}
+W.insertAdjacentHTML('beforeend',
+'<div class="lane" style="top:70px;background:var(--pre)"></div><div class="lane" style="top:310px;background:var(--deb)"></div>'+
+'<div class="lt" style="left:270px;top:66px;color:var(--pre)">Trả trước</div><div class="lt" style="left:270px;top:306px;color:var(--deb)">Công nợ</div>'+
+[0,1].map(r=>[0,1,2,3,4].map(i=>'<div class="ar" style="left:'+(i?243+i*140:226)+'px;top:'+(r?372:132)+'px">→</div>').join('')).join('')+
+S.map(s=>{const w=s.w||110,d=s.d||90,h=s.h||(s.nw?50:60);return '<div class="bx'+(s.nw?' new':'')+'" data-id="'+s.id+'" data-ln="'+s.ln+'" style="--c:'+col[s.ln]+';left:'+s.x+'px;top:'+s.y+'px;width:'+w+'px;height:'+d+'px">'+
+'<i style="left:0;top:0;width:'+w+'px;height:'+h+'px;transform-origin:top;transform:rotateX(90deg)" class="fr"></i>'+
+'<i style="left:0;top:'+d+'px;width:'+w+'px;height:'+h+'px;transform-origin:top;transform:rotateX(90deg)" class="fr"></i>'+
+'<i style="left:0;top:0;width:'+h+'px;height:'+d+'px;transform-origin:left;transform:rotateY(-90deg)" class="sd"></i>'+
+'<i style="left:'+w+'px;top:0;width:'+h+'px;height:'+d+'px;transform-origin:left;transform:rotateY(-90deg)" class="sd"></i>'+
+'<i class="tp" style="transform:translateZ('+h+'px)">'+esc(s.t)+'</i></div>'}).join(''));
+let rz=-30,rx=56,sel='s0';
+const fit=()=>Math.min(1,sc.clientWidth/1150);
+const place=()=>{W.style.transform='scale('+fit()+') rotateX('+rx+'deg) rotateZ('+rz+'deg)'};
+const ro=new ResizeObserver(place);ro.observe(sc);
+const note=document.getElementById('note'),det=document.getElementById('det');
+const show=id=>{sel=id;const s=S.find(v=>v.id===id);
+document.querySelectorAll('.bx').forEach(b=>b.classList.toggle('sel',b.dataset.id===id));
+det.innerHTML='<h3>'+esc(s.n||s.t)+(s.ln==='sh'?'':' · '+(s.ln==='pre'?'Trả trước':'Công nợ'))+'</h3><dl><dt>Ai làm</dt><dd>'+esc(s.who)+'</dd><dt>Khi nào</dt><dd>'+esc(s.when)+'</dd><dt>Chứng từ</dt><dd>'+esc(s.doc)+'</dd></dl><p class="gy"><b>Góp ý:</b> '+esc(s.gy)+'</p>';
+note.value=notes[id]||''};
+const list=()=>{document.getElementById('all').innerHTML=S.filter(s=>notes[s.id]).map(s=>'<li><b>'+esc(s.t)+(s.ln==='sh'?'':' ('+(s.ln==='pre'?'trả trước':'công nợ')+')')+':</b> '+esc(notes[s.id])+'</li>').join('')||'<li class="hint">Chưa có ghi chú nào.</li>'};
+note.addEventListener('input',()=>{const v=note.value.trim();if(v)notes[sel]=note.value;else delete notes[sel];
+try{localStorage.setItem('kas811-notes',JSON.stringify(notes));document.getElementById('saved').textContent='Đã lưu lúc '+new Date().toLocaleTimeString('vi-VN')}catch(e){document.getElementById('saved').textContent='Trình duyệt này không cho lưu, ghi chú sẽ mất khi tải lại.'}list()});
+let drag=null,moved=0;
+sc.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,rz,rx};moved=0;W.classList.add('drag')});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.abs(dx)+Math.abs(dy);rz=drag.rz+dx*.35;rx=Math.max(20,Math.min(75,drag.rx-dy*.25));place()});
+addEventListener('pointerup',e=>{if(!drag)return;drag=null;W.classList.remove('drag');if(moved<6){const b=document.elementFromPoint(e.clientX,e.clientY)?.closest('.bx');if(b)show(b.dataset.id)}});
+document.getElementById('tools').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.v){document.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('on',x===b));const v=b.dataset.v;document.querySelectorAll('.bx').forEach(x=>x.classList.toggle('dim',v!=='all'&&x.dataset.ln!=='sh'&&x.dataset.ln!==v))}
+if(b.dataset.r!==undefined){const r=+b.dataset.r;if(r)rz+=r;else{rz=-30;rx=56}place()}});
+const tb=document.getElementById('tb');
+const draw=f=>{tb.innerHTML=G.filter(g=>f==='all'||g[1]===f||g[3]===f).map(g=>'<tr><td>'+g[0]+'</td><td>'+esc(g[1]+' · '+g[2])+'</td><td><span class="pr '+(g[3]==='Cao'?'c':g[3]==='Thấp'?'h':'t')+'">'+g[3]+'</span></td><td>'+esc(g[4])+'</td><td>'+esc(g[5])+'</td><td>'+esc(g[6])+'</td></tr>').join('');
+tb.querySelectorAll('tr').forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=['#','Vị trí','Ưu tiên','Vấn đề','Đề xuất','Người chốt'][i]))};
+document.getElementById('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));draw(b.dataset.f)});
+document.getElementById('cp').addEventListener('click',async e=>{const t=S.filter(s=>notes[s.id]).map(s=>s.t+': '+notes[s.id]).join('\n');try{await navigator.clipboard.writeText(t||'(chưa có ghi chú)');e.target.textContent='Đã sao chép'}catch(x){e.target.textContent='Không sao chép được'}});
+const O=[
+['0','Danh sách NCC','Chọn NCC trong danh sách chung trên PRESS (chép 1 lần từ KiotViet, sau đó thêm / sửa trên PRESS). NCC mới hoặc đổi số TK → gọi xác nhận lại với NCC','Kế toán','Trước lần chuyển tiền đầu tiên','Hồ sơ NCC: số TK, chủ TK, ngân hàng, công ty / hộ KD, trả trước / công nợ, hạn TT'],
+['1','Khảo sát giá','Dưới 1 triệu: chỉ PO. 1 – dưới 2 triệu: khảo sát AI + 1 báo giá. Từ 2 triệu: khảo sát AI + 3 báo giá. Từ 5 triệu: thêm Giám đốc duyệt','Quản lý','Trước khi lập PO. Khảo sát AI dùng lại trong tháng, báo giá lấy theo từng đơn','Khảo sát giá, báo giá NCC'],
+['2','Lập PO','Ghi đơn vị mua HKD 811, NCC, từng dòng hàng (mã, SL, ĐVT, đơn giá), trả trước hay công nợ + hạn TT','Quản lý','','PO + đính kèm bước 1'],
+['3','Duyệt PO','Kế toán duyệt; từ 5 triệu Giám đốc duyệt thêm. Gửi PO cho NCC, NCC xác nhận số tiền và ngày giao','Kế toán trưởng + Giám đốc','','PO đã duyệt'],
+['4','Chuyển tiền','KT kiểm TK NCC khớp hồ sơ, chuẩn bị QR đúng số tiền, nội dung CK ghi mã PO → Chủ HKD chuyển từ TK Hộ kinh doanh → gửi bill vào nhóm Zalo NCC','Kế toán chuẩn bị, Chủ hộ kinh doanh chuyển','11:00 – 14:00, Thứ 2 – Chủ nhật. Ngoài giờ chờ khung kế tiếp','Bill chuyển khoản'],
+['5','Ảnh chuyển khoản','PRESS tự lấy ảnh CK qua Krevo chat khi bill gửi vào nhóm Zalo NCC, gắn vào PO theo mã PO. Không bắt nhập ngay; chưa có thì PO hiện "chờ CK"','Tự động (PRESS)','Sau khi chuyển tiền','Ảnh màn hình CK trong hồ sơ PO'],
+['6','Nhận hàng','Kiểm đếm theo PO + phiếu giao. Đủ → ký "đủ" (họ tên, ngày giờ). Thiếu / lỗi → ghi rõ trên phiếu, không ký "đủ", báo người đặt hàng + KT','Người nhận hàng kho 811 (chờ ý kiến B4)','Khi hàng về','Phiếu giao ký nhận, chuyển KT ngay'],
+['7','Đối chiếu','PO ↔ phiếu giao ↔ hóa đơn: tên hàng, SL, đơn giá, tổng tiền. Lệch → liên hệ NCC, chưa trả phần lệch','Kế toán','Sau khi nhận hàng','Hóa đơn / chứng từ tên Hộ kinh doanh (loại chứng từ: B8); lưu theo mã PO'],
+['8','Công nợ','Theo dõi hạn, báo KT trước hạn → KT đối chiếu (bước 7) rồi chuyển tiền (bước 4). Đối chiếu công nợ NCC hằng tháng, riêng Hộ kinh doanh','Anh Đoài','Hàng mua công nợ','Sổ công nợ NCC'],
+['9','Ngoại lệ','Đơn gấp: chờ ý kiến (B6) · Mua lẻ: phải có bill · Hàng trả / đổi: có phiếu, điều chỉnh công nợ','','','']];
+const Q=[
+['1','Chủ HKD tạo lệnh chuyển tiền từ TK Hộ kinh doanh, 11–14h Thứ 2 – Chủ nhật; ai kiểm TK NCC + chuẩn bị QR trước khung giờ','KT kiểm + chuẩn bị, Chủ HKD chuyển','Loan, Đoài'],
+['2','Ai thêm NCC / nhập số TK NCC trên PRESS; ai kiểm; ai duyệt (danh sách chung 2 đơn vị)','Người đặt hàng thêm → anh Đoài gọi xác nhận NCC → Giám đốc duyệt','Đoài'],
+['3','Kế toán trưởng duyệt PO Hộ kinh doanh là ai','Chưa có – xin ý kiến (người duyệt PO không được là người kiểm đếm nhận hàng)','Loan, Đoài'],
+['4','Ai kiểm đếm, ký nhận hàng ở kho 811','Chưa có','Loan, Đoài'],
+['5','Hàng trả trước bị thiếu / lỗi: NCC giao bù, hoàn tiền hay trừ đơn sau; ai theo dõi; mấy ngày','Chưa có','Loan, Đoài'],
+['6','Đơn gấp: bỏ được bước nào, ai duyệt, bổ sung chứng từ trong mấy ngày; mua lẻ tối đa bao nhiêu','Chưa có','Đoài'],
+['7','Mức tiền ở bước 1 tính trước hay sau thuế GTGT; cấm chia nhỏ đơn để né mức duyệt','Chưa có','Đoài'],
+['8','Chứng từ Hộ kinh doanh cần lấy khi mua hàng: hóa đơn NCC hay bảng kê; mua từ mấy triệu phải chuyển khoản','Nhờ anh Đoài xác nhận theo quy định hiện hành','Đoài']];
+let ck={};try{ck=JSON.parse(localStorage.getItem('kas811-check')||'{}')}catch(e){}
+const rows=(arr,p,hd)=>arr.map(r=>{const k=p+r[0];return '<tr'+(ck[k]?' class="ok"':'')+'><td data-l="'+hd[0]+'"><input type="checkbox" data-k="'+k+'" aria-label="Đã kiểm '+esc(p+r[0])+'"'+(ck[k]?' checked':'')+'></td>'+r.map((c,i)=>'<td data-l="'+hd[i+1]+'">'+esc(c)+'</td>').join('')+'</tr>'}).join('');
+document.getElementById('ob').innerHTML=rows(O,'b',['Đã kiểm','Bước','Việc','Làm gì','Ai làm','Khi nào','Chứng từ']);
+document.getElementById('oq').innerHTML=rows(Q,'q',['Đã kiểm','STT','Nội dung','Đề xuất hiện tại','Ai trả lời']);
+document.querySelector('.org').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;if(e.target.checked)ck[k]=1;else delete ck[k];e.target.closest('tr').classList.toggle('ok',e.target.checked);try{localStorage.setItem('kas811-check',JSON.stringify(ck))}catch(x){}});
+place();show('s0');draw('all');list();
+}
+</script>
+</body></html>
