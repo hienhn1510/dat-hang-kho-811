@@ -24,7 +24,7 @@ Người dùng: anh Hiển (kho bán hàng). Trả lời tiếng Việt, ngắn,
 |---|---|
 | App đặt hàng | `index.html` = artifact https://claude.ai/artifact/KxcgyUqQioEmDVezwfrMFP (slug 998865c1-6ece-4bbb-b5f5-99b71dcfe09a). Capabilities: db, desktop, sample(images), user. Đang **public** → mọi lần publish kèm `shared_live:"public"` + `artifact_title:"Đặt hàng kho 811"`. |
 | Trang quy trình 3D | `quy-trinh-3d.html` = https://claude.ai/artifact/RsdYKEmdtuDbC99fU61kiV |
-| Sheet tên gọn 59 mã (chờ anh duyệt) | https://claude.ai/artifact/XvnhFyUj1MFSQ5pthoEmde |
+| Sheet tên gọn 59 mã (đã áp vào app 26/12) | https://claude.ai/artifact/XvnhFyUj1MFSQ5pthoEmde |
 | Danh mục mã | `data/catalog.json` (bản sao db `items/*`, 223 mã quét KiotViet năm 2026). Dựng lại: `python3 tools/kiotviet/build.py` (đọc `scan.tsv`, `lq.txt`, `tengon.tsv`) |
 | Tóm tắt các phiên | `claude/tom-tat-chat/` |
 
