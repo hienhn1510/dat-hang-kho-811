@@ -1,651 +1,5349 @@
 [
- {
-  "ma": "TDM60100mm-100g",
-  "ten": "Túi dán miệng 6x10cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7900,
-  "giaTruocVat": 7900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM160230mm-100g",
-  "ten": "Túi dán miệng 16x23cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 6900,
-  "giaTruocVat": 6900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-05",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM100150mm-100g",
-  "ten": "Túi dán miệng 10x15cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7600,
-  "giaTruocVat": 7600,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM130180mm-100g",
-  "ten": "Túi dán miệng 13x18cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 6900,
-  "giaTruocVat": 6900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-09",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM220300mm-100g",
-  "ten": "Túi dán miệng 22x30cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 5900,
-  "giaTruocVat": 5900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM170280mm-100g",
-  "ten": "Túi dán miệng 17x28cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 6900,
-  "giaTruocVat": 6900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM140200mm-100g",
-  "ten": "Túi dán miệng 14x20cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 6900,
-  "giaTruocVat": 6900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM120200mm-100g",
-  "ten": "Túi dán miệng 12x20cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 6900,
-  "giaTruocVat": 6900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM240300mm-100g",
-  "ten": "Túi dán miệng 24x30cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 5900,
-  "giaTruocVat": 5900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM300420mm-100g",
-  "ten": "Túi dán miệng 30x42cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 5900,
-  "giaTruocVat": 5900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM180280mm-100g",
-  "ten": "Túi dán miệng 18x28cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 6900,
-  "giaTruocVat": 6900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM110160mm-100g",
-  "ten": "Túi dán miệng 11x16cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7600,
-  "giaTruocVat": 7600,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Mo-3-Kg",
-  "ten": "Màng mờ cuộn lớn lõi 3inch",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 80000,
-  "giaTruocVat": 80000,
-  "ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
-  "capNhat": "2026-12-01",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM80150mm-100g",
-  "ten": "Túi dán miệng 8x15cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7900,
-  "giaTruocVat": 7900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "ChongSoc20cm",
-  "ten": "Cuộn xốp chống sốc ngang 20cm",
-  "nhom": "Khác",
-  "dvt": "Hộp",
-  "gia": 57000,
-  "giaTruocVat": 57000,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-30",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM90160mm-100g",
-  "ten": "Túi dán miệng 9x16cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7900,
-  "giaTruocVat": 7900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "C300OFS-A4-1",
-  "ten": "Giấy in offset A4 C300",
-  "nhom": "Giấy",
-  "dvt": "Tờ",
-  "gia": 421.45,
-  "giaTruocVat": 390.23,
-  "ncc": "Công ty CP Giấy CP",
-  "capNhat": "2026-12-11",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "C300OFS-32,5-1",
-  "ten": "Giấy in offset 32,5 C300",
-  "nhom": "Giấy",
-  "dvt": "Tờ",
-  "gia": 652.24,
-  "giaTruocVat": 603.93,
-  "ncc": "Công ty CP Giấy CP",
-  "capNhat": "2026-12-11",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM260330mm-100g",
-  "ten": "Túi dán miệng 26x33cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 5900,
-  "giaTruocVat": 5900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM70120mm-100g",
-  "ten": "Túi dán miệng 7x12cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7900,
-  "giaTruocVat": 7900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop005",
-  "ten": "Hộp 10x6x6",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 600,
-  "giaTruocVat": 600,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-30",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "plasticA4",
-  "ten": "Màng ép plastic A4 yidu 150mic",
-  "nhom": "Giấy",
-  "dvt": "Tờ",
-  "gia": 1440,
-  "giaTruocVat": 1440,
-  "ncc": "Công ty TNHH An Mộc Lam",
-  "capNhat": "2026-11-12",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop006",
-  "ten": "Hộp 8x8x12",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 750,
-  "giaTruocVat": 750,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-07",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop009",
-  "ten": "Hộp 15x10x5",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 1040,
-  "giaTruocVat": 1040,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-07",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "CuonMang-KimTuyenCat-50m",
-  "ten": "Cuộn màng kim tuyến cát 50m khổ 32cm",
-  "nhom": "Khác",
-  "dvt": "Cuộn",
-  "gia": 210600,
-  "giaTruocVat": 195000,
-  "ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
-  "capNhat": "2026-11-04",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS110160-32pKD",
-  "ten": "Xấp 32 bọc bài The KAS 110x160mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3420,
-  "giaTruocVat": 3420,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS6590-100pKD",
-  "ten": "Xấp 100 bọc bài The KAS 65x90mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3870.89,
-  "giaTruocVat": 3870.89,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop003",
-  "ten": "Hộp dẹt 35x25x3",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 2756.16,
-  "giaTruocVat": 2552,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-12-11",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop004",
-  "ten": "Hộp dẹt 34x29x5",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 3663.36,
-  "giaTruocVat": 3392,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-12-11",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "C200OFS-A3-1",
-  "ten": "Giấy in offset A3 C200",
-  "nhom": "Giấy",
-  "dvt": "Tờ",
-  "gia": 652.02,
-  "giaTruocVat": 603.72,
-  "ncc": "Công ty CP Giấy CP",
-  "capNhat": "2026-12-11",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "C300OFS-A3-1",
-  "ten": "Giấy in offset A3 C300",
-  "nhom": "Giấy",
-  "dvt": "Tờ",
-  "gia": 862.96,
-  "giaTruocVat": 799.04,
-  "ncc": "Công ty CP Giấy CP",
-  "capNhat": "2026-12-11",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS102150-35pKD",
-  "ten": "Xấp 35 bọc bài The KAS 102x150mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3598.39,
-  "giaTruocVat": 3598.39,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-09",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS72120-65pKD",
-  "ten": "Xấp 65 bọc bài The KAS 72x120mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3598.62,
-  "giaTruocVat": 3598.62,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-09",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Decal115-P-1",
-  "ten": "Giấy decal A3, A4 C115gsm",
-  "nhom": "Giấy",
-  "dvt": "Tờ",
-  "gia": 920,
-  "giaTruocVat": 920,
-  "ncc": "Công ty TNHH Giấy in Chợ Lớn",
-  "capNhat": "2026-12-05",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "dayquaitui-Do",
-  "ten": "Dây quai túi đỏ",
-  "nhom": "Khác",
-  "dvt": "Cái",
-  "gia": 0,
-  "giaTruocVat": 0,
-  "ncc": "Sản xuất bài 368",
-  "capNhat": "2026-12-04",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "MC-CAT-125x145",
-  "ten": "Màng co cắt 125x145",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 60000,
-  "giaTruocVat": 60000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "MC-CAT-165x240",
-  "ten": "Màng co cắt 165x240",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 60000,
-  "giaTruocVat": 60000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "MC-CAT-95x120",
-  "ten": "Màng co cắt 95x120",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 60000,
-  "giaTruocVat": 60000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "MC-CAT-85x120",
-  "ten": "Màng co cắt 85x120",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 60000,
-  "giaTruocVat": 60000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-12-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "HCheo-3-kg",
-  "ten": "Màng hologram chéo lõi 3inch",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 165000,
-  "giaTruocVat": 165000,
-  "ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
-  "capNhat": "2026-12-01",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop007",
-  "ten": "Hộp 12x12x6",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 1060,
-  "giaTruocVat": 1060,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-30",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop002",
-  "ten": "Hộp dẹt 25x18x3",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 1560,
-  "giaTruocVat": 1560,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-30",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS6190-100pKD",
-  "ten": "Xấp 100 bọc bài The KAS 61x90mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3870,
-  "giaTruocVat": 3870,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-28",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "tuiquaido35",
-  "ten": "Túi xách quai đỏ size 35",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 75000,
-  "giaTruocVat": 75000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-28",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "tuiquaido30",
-  "ten": "Túi xách quai đỏ size 30",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 75000,
-  "giaTruocVat": 75000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-28",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Tuden60",
-  "ten": "Túi rác đen size 60",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 37000,
-  "giaTruocVat": 37000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-28",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Niemphong25",
-  "ten": "Túi niêm phong size 25",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 55000,
-  "giaTruocVat": 55000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-28",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Niemphong17",
-  "ten": "Túi niêm phong size 17",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 55000,
-  "giaTruocVat": 55000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-28",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "tdm77-1kg",
-  "ten": "Túi dán miệng 7x7cm (1kg)",
-  "nhom": "Túi dán miệng",
-  "dvt": "kg",
-  "gia": 80000,
-  "giaTruocVat": 80000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-26",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM120200mm-1kg",
-  "ten": "Túi dán miệng 12x20cm - 1kg",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 67000,
-  "giaTruocVat": 67000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-25",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "DecalA6",
-  "ten": "Decal tem nhiệt 100x150mm A6",
-  "nhom": "Giấy",
-  "dvt": "Cuộn",
-  "gia": 52000,
-  "giaTruocVat": 52000,
-  "ncc": "Nam Nguyễn",
-  "capNhat": "2026-11-14",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM70100mm-100g",
-  "ten": "Túi dán miệng 7x10cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7900,
-  "giaTruocVat": 7900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-10",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "TDM60150mm-100g",
-  "ten": "Túi dán miệng 6x15cm - 100g",
-  "nhom": "Túi dán miệng",
-  "dvt": "Xấp",
-  "gia": 7900,
-  "giaTruocVat": 7900,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-10",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Hop001",
-  "ten": "Hộp dẹt 20x12x8",
-  "nhom": "Hộp",
-  "dvt": "Hộp",
-  "gia": 1320,
-  "giaTruocVat": 1320,
-  "ncc": "Công ty TNHH Zador (thùng hộp)",
-  "capNhat": "2026-11-07",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS5790",
-  "ten": "Bọc bài The KAS 57x90mm (kg)",
-  "nhom": "Sleeve",
-  "dvt": "kg",
-  "gia": 82000,
-  "giaTruocVat": 82000,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-11-03",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS5790-100pKD",
-  "ten": "Xấp 100 bọc bài The KAS 57x90mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3644.07,
-  "giaTruocVat": 3644.07,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-10-22",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "Bong-3-kg",
-  "ten": "Màng bóng cuộn lớn lõi 3inch",
-  "nhom": "Khác",
-  "dvt": "kg",
-  "gia": 81000,
-  "giaTruocVat": 75000,
-  "ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
-  "capNhat": "2026-10-15",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS6590-85pKD",
-  "ten": "Xấp 85 bọc bài The KAS 65x90mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3871.5,
-  "giaTruocVat": 3871.5,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-10-01",
-  "nguon": "KiotViet – lần nhập gần nhất"
- },
- {
-  "ma": "KAS60100-85pKD",
-  "ten": "Xấp 85 bọc bài The KAS 60x100mm",
-  "nhom": "Sleeve",
-  "dvt": "Xấp",
-  "gia": 3876.52,
-  "giaTruocVat": 3876.52,
-  "ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
-  "capNhat": "2026-10-01",
-  "nguon": "KiotViet – lần nhập gần nhất"
- }
+{
+"ma": "HCNH-B",
+"tenKV": "Hộp chiết nước hoa - Be (Cái)",
+"ten": "Hộp chiết nước hoa - Be",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3100
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 3100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "HS-ILY",
+"tenKV": "TP-Hộp bung I Love You-Hộp sóng ILY (Cái)",
+"ten": "TP-Hộp bung I Love You-Hộp sóng ILY",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "HS-ILY-DEN",
+"tenKV": "TP-Hộp bung I Love You-Hộp sóng ILY Màu ĐEN (Cái)",
+"ten": "TP-Hộp bung I Love You-Hộp sóng ILY Màu ĐEN",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "CT2",
+"tenKV": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT2)",
+"ten": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT2)",
+"nhom": "BTP in ấn",
+"dvt": "",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 17500
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 17500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "CT3",
+"tenKV": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT3)",
+"ten": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT3)",
+"nhom": "BTP in ấn",
+"dvt": "",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 32000
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 32000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "CT5",
+"tenKV": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT5)",
+"ten": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT5)",
+"nhom": "BTP in ấn",
+"dvt": "",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4900
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 4900,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "CT6",
+"tenKV": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT6)",
+"ten": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT6)",
+"nhom": "BTP in ấn",
+"dvt": "",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4900
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 4900,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "CT7",
+"tenKV": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT7)",
+"ten": "Tag Thẻ Cảm Ơn Thank You Hình Tròn (mẫu CT7)",
+"nhom": "BTP in ấn",
+"dvt": "",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4900
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 4900,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BC-4-XXG",
+"tenKV": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA BY RAINBOWGAME (Cái)",
+"ten": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA BY RAINBOWGAME",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 8830
+}
+],
+"capNhat": "2026-03-02",
+"soLan": 1,
+"slGanNhat": 8830,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BC-3-XXG",
+"tenKV": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA DRINKING GAME 2 TRONG 1 (Cái)",
+"ten": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA DRINKING GAME 2 TRONG 1",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10015
+}
+],
+"capNhat": "2026-03-02",
+"soLan": 2,
+"slGanNhat": 9050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BC-6-XXG",
+"tenKV": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA THEKAS VER PASTEL (Cái)",
+"ten": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA THEKAS VER PASTEL",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 12040
+}
+],
+"capNhat": "2026-03-02",
+"soLan": 2,
+"slGanNhat": 11080,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BC-2-XXG",
+"tenKV": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA XANH LÁ (Cái)",
+"ten": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi BẦU CUA XANH LÁ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 6700
+}
+],
+"capNhat": "2026-03-02",
+"soLan": 1,
+"slGanNhat": 6700,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BC-5-XXG",
+"tenKV": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi Bộ Bầu cua Xanh biển The Kas (Cái)",
+"ten": "[BTP] 1 Xúc Xắc giấy Bộ trò chơi Bộ Bầu cua Xanh biển The Kas",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 8720
+}
+],
+"capNhat": "2026-03-02",
+"soLan": 1,
+"slGanNhat": 8720,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-Dzo-3",
+"tenKV": "[BTP] Hộp I350 2-3 DZô (ver 3) - 35 lá (Cái)",
+"ten": "[BTP] Hộp I350 2-3 DZô (ver 3) - 35 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3100
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 3100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BC-2",
+"tenKV": "[BTP] Hộp I350 Bầu cua xanh lá (Cái)",
+"ten": "[BTP] Hộp I350 Bầu cua xanh lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BC-1",
+"tenKV": "[BTP] Hộp I350 Bầu cua đỏ nhỏ (Cái)",
+"ten": "[BTP] Hộp I350 Bầu cua đỏ nhỏ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-TAROT-C",
+"tenKV": "[BTP] Hộp I350 BỘ BÀI TAROT CENTENNIAL (Cái)",
+"ten": "[BTP] Hộp I350 BỘ BÀI TAROT CENTENNIAL",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5050
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 5050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BT-7",
+"tenKV": "[BTP] Hộp I350 Bộ Bài Tây SEER'S DECK (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Bài Tây SEER'S DECK",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4900
+}
+],
+"capNhat": "2026-03-21",
+"soLan": 1,
+"slGanNhat": 4900,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BT-8",
+"tenKV": "[BTP] Hộp I350 Bộ Bài Tây TYPE DECK (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Bài Tây TYPE DECK",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5400
+}
+],
+"capNhat": "2026-03-21",
+"soLan": 1,
+"slGanNhat": 5400,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BC-6",
+"tenKV": "[BTP] Hộp I350 Bộ Bầu cua Pastel (bàn cứng) (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Bầu cua Pastel (bàn cứng)",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 945
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 945,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-LUBABU",
+"tenKV": "[BTP] Hộp I350 Bộ Trò chơi LUBABU (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Trò chơi LUBABU",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 900
+}
+],
+"capNhat": "2026-03-08",
+"soLan": 1,
+"slGanNhat": 900,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-LUCK8",
+"tenKV": "[BTP] Hộp I350 Bộ Trò chơi LUCK8 (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Trò chơi LUCK8",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 963
+}
+],
+"capNhat": "2026-03-08",
+"soLan": 1,
+"slGanNhat": 963,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-LOTO-3",
+"tenKV": "[BTP] Hộp I350 Bộ Trò chơi Lô tô Gạch bông Sứ Xanh (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Trò chơi Lô tô Gạch bông Sứ Xanh",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4771
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 4771,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MYKAY",
+"tenKV": "[BTP] Hộp I350 Bộ Trò chơi MỲ KAY (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Trò chơi MỲ KAY",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 960
+}
+],
+"capNhat": "2026-03-08",
+"soLan": 1,
+"slGanNhat": 960,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-RR",
+"tenKV": "[BTP] Hộp I350 Bộ Trò chơi RAU RĂM (Cái)",
+"ten": "[BTP] Hộp I350 Bộ Trò chơi RAU RĂM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 960
+}
+],
+"capNhat": "2026-03-08",
+"soLan": 1,
+"slGanNhat": 960,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BT-6",
+"tenKV": "[BTP] Hộp I350 Bộ bài tây AZURE COURT (Cái)",
+"ten": "[BTP] Hộp I350 Bộ bài tây AZURE COURT",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BT-5",
+"tenKV": "[BTP] Hộp I350 Bộ bài tây FREAKREALM (Cái)",
+"ten": "[BTP] Hộp I350 Bộ bài tây FREAKREALM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BC-5",
+"tenKV": "[BTP] Hộp I350 Bộ trò chơi Bộ Bầu cua Xanh biển The Kas (Cái)",
+"ten": "[BTP] Hộp I350 Bộ trò chơi Bộ Bầu cua Xanh biển The Kas",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-LOTO-2",
+"tenKV": "[BTP] Hộp I350 Bộ trò chơi Lô tô Gạch bông trắng (Cái)",
+"ten": "[BTP] Hộp I350 Bộ trò chơi Lô tô Gạch bông trắng",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4885
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 4885,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-Me1-N",
+"tenKV": "[BTP] Hộp I350 Bộ trò chơi MEME 1 - 50 lá ver Nào (Cái)",
+"ten": "[BTP] Hộp I350 Bộ trò chơi MEME 1 - 50 lá ver Nào",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5050
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 5050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-Me2-Nha",
+"tenKV": "[BTP] Hộp I350 Bộ trò chơi MEME 2 - 50 lá ver NHÁ (Cái)",
+"ten": "[BTP] Hộp I350 Bộ trò chơi MEME 2 - 50 lá ver NHÁ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 6200
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 6200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-LP-N",
+"tenKV": "[BTP] Hộp I350 Bộ trò chơi Ma sói Lupin (Hộp thường) - 35 lá (Cái)",
+"ten": "[BTP] Hộp I350 Bộ trò chơi Ma sói Lupin (Hộp thường) - 35 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5050
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 5050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-BUN",
+"tenKV": "[BTP] Hộp I350 Bộ trò chơi Uống nước (Cái)",
+"ten": "[BTP] Hộp I350 Bộ trò chơi Uống nước",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 6050
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 2,
+"slGanNhat": 5050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MS-DR21",
+"tenKV": "[BTP] Hộp I350 Ma Sói Dread - 21 lá (Cái)",
+"ten": "[BTP] Hộp I350 Ma Sói Dread - 21 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 12022
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 3,
+"slGanNhat": 4332,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MS-MA21",
+"tenKV": "[BTP] Hộp I350 Ma Sói MIDNIGHT A (MA) - 21 lá (Cái)",
+"ten": "[BTP] Hộp I350 Ma Sói MIDNIGHT A (MA) - 21 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10050
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 10050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MS-MA66",
+"tenKV": "[BTP] Hộp I350 Ma Sói MIDNIGHT A (MA) - 66 lá (Cái)",
+"ten": "[BTP] Hộp I350 Ma Sói MIDNIGHT A (MA) - 66 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3100
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 3100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MS-S",
+"tenKV": "[BTP] Hộp I350 Ma Sói Simple - 21 lá (Cái)",
+"ten": "[BTP] Hộp I350 Ma Sói Simple - 21 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4400
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 4400,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MS-H21",
+"tenKV": "[BTP] Hộp I350 Ma sói Howling - 21 lá (Cái)",
+"ten": "[BTP] Hộp I350 Ma sói Howling - 21 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10068
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 10068,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MS-H66",
+"tenKV": "[BTP] Hộp I350 Ma sói Howling - 66 lá (Cái)",
+"ten": "[BTP] Hộp I350 Ma sói Howling - 66 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10030
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 10030,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-MHD-1",
+"tenKV": "[BTP] Hộp I350 Mèo hủy diệt (Hộp đỏ) (Cái)",
+"ten": "[BTP] Hộp I350 Mèo hủy diệt (Hộp đỏ)",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 4915
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 4915,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-NL-1",
+"tenKV": "[BTP] Hộp I350 Nói hay Làm (ver trường lớp) (Cái)",
+"ten": "[BTP] Hộp I350 Nói hay Làm (ver trường lớp)",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 6200
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 6200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-HUE-3",
+"tenKV": "[BTP] Hộp I350 Still Sober (Huệ 2) (Cái)",
+"ten": "[BTP] Hộp I350 Still Sober (Huệ 2)",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10069
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 2,
+"slGanNhat": 5060,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-TAROT-7",
+"tenKV": "[BTP] Hộp I350 Tarot Caelestis (Cái)",
+"ten": "[BTP] Hộp I350 Tarot Caelestis",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-05-15",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-TAROT-2",
+"tenKV": "[BTP] Hộp I350 Tarot THE STRENGTH 78 lá (Cái)",
+"ten": "[BTP] Hộp I350 Tarot THE STRENGTH 78 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5050
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 5050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-HUE",
+"tenKV": "[BTP] Hộp I350 Tám say chưa chai- ( Huệ) 70 lá (Cái)",
+"ten": "[BTP] Hộp I350 Tám say chưa chai- ( Huệ) 70 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10039
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 10039,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-TS",
+"tenKV": "[BTP] Hộp I350 Tứ Sắc (Cái)",
+"ten": "[BTP] Hộp I350 Tứ Sắc",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1971
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1971,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-UIA",
+"tenKV": "[BTP] Hộp I350 Uno UIA (Cái)",
+"ten": "[BTP] Hộp I350 Uno UIA",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3100
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 3100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-YT",
+"tenKV": "[BTP] Hộp I350 Yêu Thêm - Love Again (Cái)",
+"ten": "[BTP] Hộp I350 Yêu Thêm - Love Again",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5050
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 5050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-CHAO-2",
+"tenKV": "[BTP] LÁ BÀI - RUỘT BỘ BỘ TRÒ CHƠI LẬT MẶT (Cái)",
+"ten": "[BTP] LÁ BÀI - RUỘT BỘ BỘ TRÒ CHƠI LẬT MẶT",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2368
+}
+],
+"capNhat": "2026-06-05",
+"soLan": 1,
+"slGanNhat": 2368,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-CHAO-1",
+"tenKV": "[BTP] LÁ BÀI - RUỘT BỘ Bộ trò chơi TỐI THƯỢNG ĐỎ 108 LÁ (Cái)",
+"ten": "[BTP] LÁ BÀI - RUỘT BỘ Bộ trò chơi TỐI THƯỢNG ĐỎ 108 LÁ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-08-27",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-DOD",
+"tenKV": "[BTP] LÁ BÀI - RUỘT BỘ DOD - 20 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - RUỘT BỘ DOD - 20 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3195
+}
+],
+"capNhat": "2026-06-05",
+"soLan": 1,
+"slGanNhat": 3195,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-HEN",
+"tenKV": "[BTP] LÁ BÀI - RUỘT BỘ Hẹn (CHƯA GỒM CHI TIẾT KHÁC)- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - RUỘT BỘ Hẹn (CHƯA GỒM CHI TIẾT KHÁC)- BÁN THÀNH PHẨM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-09-11",
+"soLan": 2,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-DVKN",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bài Tây ĐẠI VIỆT KỲ NHÂN Kim tuyến - 100 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bài Tây ĐẠI VIỆT KỲ NHÂN Kim tuyến - 100 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-05-14",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-TAROT-C",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi CENTENNIAL TAROT - 78 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi CENTENNIAL TAROT - 78 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-05-14",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-DR-2",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Drunk in Love - 55 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Drunk in Love - 55 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-HighCat",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi High 5 cat (Mèo đập tay) - 64 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi High 5 cat (Mèo đập tay) - 64 lá- BÁN ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-09-11",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-HSN-L",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Học sinh ngoan (hộp đẹp) - 56 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Học sinh ngoan (hộp đẹp) - 56 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-05-15",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-DO-BF",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Like A Fish (ver Big Fish) - 35 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Like A Fish (ver Big Fish) - 35 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-DO-SF",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Like A Fish (ver Small Fish) - 35 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Like A Fish (ver Small Fish) - 35 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-Me1-B",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver Bạn (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver Bạn",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 15000,
+"giaTruocVat": 15000,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2500
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-Me1-L",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver Lên (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver Lên",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2500
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-Me1-Q",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver Quẩy (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver Quẩy",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2500
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-Me1-E",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver ÊI (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME 1 - 50 lá ver ÊI",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 1500,
+"giaTruocVat": 1500,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2500
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-ME1-20LA",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME1 20 LÁ (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MEME1 20 LÁ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-MOG",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MOGGU - 108 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi MOGGU - 108 lá- BÁN THÀNH PHẨM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-08-27",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-MS-DR66",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma Sói Dread - 66 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma Sói Dread - 66 lá- BÁN THÀNH PHẨM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-MS-H21",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma sói Howling - 21 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma sói Howling - 21 lá- BÁN THÀNH PHẨM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-MS-H66",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma sói Howling - 66 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma sói Howling - 66 lá- BÁN THÀNH PHẨM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-LP-Full",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma sói Lupin (full combo) (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Ma sói Lupin (full combo)",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-05-15",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-MHD-MR",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Mèo hủy diệt mở rộng - 102 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Mèo hủy diệt mở rộng - 102 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-MET",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Mết - 60 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Mết - 60 lá- BÁN THÀNH PHẨM",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-NL-RBG",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (By RainbowGame) - 30 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (By RainbowGame) - 30 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3195
+}
+],
+"capNhat": "2026-06-05",
+"soLan": 1,
+"slGanNhat": 3195,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-NL-2",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver Nói - Offical A) - 30 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver Nói - Offical A) - 30",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10100
+}
+],
+"capNhat": "2026-03-13",
+"soLan": 1,
+"slGanNhat": 10100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-NL-B30",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver Nói - Offical B) - 30 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver Nói - Offical B) - 30",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10100
+}
+],
+"capNhat": "2026-03-13",
+"soLan": 1,
+"slGanNhat": 10100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-NL-P",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver Pastel) - 30 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver Pastel) - 30 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 10100
+}
+],
+"capNhat": "2026-03-13",
+"soLan": 1,
+"slGanNhat": 10100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-NL-1",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver trường lớp) - 50 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm (ver trường lớp) - 50 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-RB",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm Raibow (Ver rainbow) - 28 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Nói hay Làm Raibow (Ver rainbow) - 28 ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-TAROT-DY1",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi TAROT DEEP EYE-NÂU - 78 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi TAROT DEEP EYE-NÂU - 78 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-05-14",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-TAROT-2",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Tarot THE STRENGTH 78 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Tarot THE STRENGTH 78 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 9410,
+"giaTruocVat": 9410,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5500
+}
+],
+"capNhat": "2026-05-14",
+"soLan": 2,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-TTMX",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Thì thầm mùa xuân - 50 lá (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Thì thầm mùa xuân - 50 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1050
+}
+],
+"capNhat": "2026-03-02",
+"soLan": 1,
+"slGanNhat": 1050,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-L-5",
+"tenKV": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Vũ trụ nói gì với bạn - 50 lá- BÁN THÀNH PHẨM (Cái)",
+"ten": "[BTP] LÁ BÀI - Ruột Bộ trò chơi Vũ trụ nói gì với bạn - 50 lá- BÁN THÀ",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-Me3-120",
+"tenKV": "[SP Bỏ] [BTP] Ruột Bộ trò chơi MEME 3 (Học đường) - 120 lá (Cái)",
+"ten": "[BTP] Ruột Bộ trò chơi MEME 3 (Học đường) - 120 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 5000
+}
+],
+"capNhat": "2026-07-11",
+"soLan": 1,
+"slGanNhat": 5000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-BC-6-DAY",
+"tenKV": "[BTP]-BẦU CUA PASTEL- Dây quai hộp (Cái)",
+"ten": "[BTP]-BẦU CUA PASTEL- Dây quai hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-BC-5-DAY",
+"tenKV": "[BTP]-BẦU CUA XANH DƯƠNG- Dây quai hộp (Cái)",
+"ten": "[BTP]-BẦU CUA XANH DƯƠNG- Dây quai hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-BC-2-DAY",
+"tenKV": "[BTP]-BẦU CUA XANH LÁ- Dây quai hộp (Cái)",
+"ten": "[BTP]-BẦU CUA XANH LÁ- Dây quai hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-BC-1-DAY",
+"tenKV": "[BTP]-BẦU CUA ĐỎ- Dây quai hộp (Cái)",
+"ten": "[BTP]-BẦU CUA ĐỎ- Dây quai hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-03-09",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-HSL",
+"tenKV": "[BTP]-Bộ trò chơi HIDDEN SIGNS LENOMAND 36 lá-Hộp (Cái)",
+"ten": "[BTP]-Bộ trò chơi HIDDEN SIGNS LENOMAND 36 lá-Hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3450
+}
+],
+"capNhat": "2026-07-14",
+"soLan": 1,
+"slGanNhat": 3450,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "B-L",
+"tenKV": "[BTP]-Lời nhắn từ vũ trụ (Ruột chung 3 ver Đen, Xanh, Hồng) - 36 lá (Cái)",
+"ten": "[BTP]-Lời nhắn từ vũ trụ (Ruột chung 3 ver Đen, Xanh, Hồng) - 36 lá",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 3000
+}
+],
+"capNhat": "2026-09-04",
+"soLan": 1,
+"slGanNhat": 3000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-Me3",
+"tenKV": "[BTP]-MEME 3 (Học đường) -Hộp (Cái)",
+"ten": "[BTP]-MEME 3 (Học đường) -Hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 200
+}
+],
+"capNhat": "2026-07-16",
+"soLan": 1,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "H-CHAO-4",
+"tenKV": "[BTP]-Trò chơi tối thượng - 210 lá-Hộp (Cái)",
+"ten": "[BTP]-Trò chơi tối thượng - 210 lá-Hộp",
+"nhom": "BTP in ấn",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 200
+}
+],
+"capNhat": "2026-07-16",
+"soLan": 1,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Decal115-P-1",
+"tenKV": "Hàng bán – Giấy decal 115gsm dành cho máy in (1 tờ)",
+"ten": "Decal C115 A3/A4",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 920,
+"giaTruocVat": 920,
+"ncc": "Công ty TNHH Giấy in Chợ Lớn",
+"nccKV": "CÔNG TY TNHH GIẤY IN CHỢ LỚN",
+"nccs": [
+{
+"n": "Công ty TNHH Giấy in Chợ Lớn",
+"q": 5400
+},
+{
+"n": "Công ty TNHH MTV Mạnh Tài (giấy, mực, máy in)",
+"q": 4800
+}
+],
+"capNhat": "2026-12-05",
+"soLan": 2,
+"slGanNhat": 5400,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"decal 115"
+],
+"size": ""
+},
+{
+"ma": "DecalA6",
+"tenKV": "Decal Tem Nhiệt 100x150mm A6 (In Tem) (xấp)",
+"ten": "Decal nhiệt A6",
+"nhom": "Giấy – decal",
+"dvt": "Xấp",
+"gia": 56160,
+"giaTruocVat": 52000,
+"ncc": "Nam Nguyễn",
+"nccKV": "Nam Nguyễn",
+"nccs": [
+{
+"n": "Nam Nguyễn",
+"q": 120
+}
+],
+"capNhat": "2026-12-21",
+"soLan": 2,
+"slGanNhat": 60,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"decal A6",
+"tem nhiệt"
+],
+"size": "100x150"
+},
+{
+"ma": "C200OFS-A3-1",
+"tenKV": "Giấy in ofset C200 A3 (1 tờ)",
+"ten": "Giấy C200 A3",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 652.02,
+"giaTruocVat": 603.72,
+"ncc": "Công ty CP Giấy CP",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY CP",
+"nccs": [
+{
+"n": "Công ty CP Giấy CP",
+"q": 5000
+}
+],
+"capNhat": "2026-12-11",
+"soLan": 1,
+"slGanNhat": 5000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"c200 a3"
+],
+"size": ""
+},
+{
+"ma": "C300OFS-A3-1",
+"tenKV": "Giấy in ofset C300 A3 (1 tờ)",
+"ten": "Giấy C300 A3",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 862.96,
+"giaTruocVat": 799.04,
+"ncc": "Công ty CP Giấy CP",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY CP",
+"nccs": [
+{
+"n": "Công ty CP Giấy CP",
+"q": 5000
+}
+],
+"capNhat": "2026-12-11",
+"soLan": 1,
+"slGanNhat": 5000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"c300 a3"
+],
+"size": ""
+},
+{
+"ma": "C300OFS-A4-1",
+"tenKV": "Giấy in ofset C300 A4 (1 tờ)",
+"ten": "Giấy C300 A4",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 421.45,
+"giaTruocVat": 390.23,
+"ncc": "Công ty CP Giấy CP",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY CP",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 9000
+},
+{
+"n": "Công ty CP Giấy CP",
+"q": 6000
+}
+],
+"capNhat": "2026-12-11",
+"soLan": 5,
+"slGanNhat": 6000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"c300 a4"
+],
+"size": ""
+},
+{
+"ma": "C300OFS-32,5-1",
+"tenKV": "Giấy in ofset C300 khổ 32,5 (1 tờ)",
+"ten": "Giấy C300 khổ 32,5",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 652.24,
+"giaTruocVat": 603.93,
+"ncc": "Công ty CP Giấy CP",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY CP",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 20000
+},
+{
+"n": "Công ty CP Giấy CP",
+"q": 12000
+}
+],
+"capNhat": "2026-12-11",
+"soLan": 5,
+"slGanNhat": 12000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"c300 32",
+"5"
+],
+"size": ""
+},
+{
+"ma": "GDC-7MA3",
+"tenKV": "[NVL] Giấy decal in nhanh 7 màu A3 (32.00x43.00cm) (Tờ)",
+"ten": "Giấy decal in nhanh 7 màu A3 (32.00x43.00cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 3040.52,
+"giaTruocVat": 3040.52,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 1000
+}
+],
+"capNhat": "2026-07-08",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "32.00x43.00"
+},
+{
+"ma": "GDC-F03A3",
+"tenKV": "[NVL] Giấy decal in nhanh Fasson 03 A3 (32.00x43.00cm) (Tờ)",
+"ten": "Giấy decal in nhanh Fasson 03 A3 (32.00x43.00cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 1795.78,
+"giaTruocVat": 1795.78,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 2000
+}
+],
+"capNhat": "2026-07-08",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "32.00x43.00"
+},
+{
+"ma": "GDC-OJIA3",
+"tenKV": "[NVL] Giấy decal in nhanh OJI dày A3 (32x43cm) (Tờ)",
+"ten": "Giấy decal in nhanh OJI dày A3 (32x43cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 1592.72,
+"giaTruocVat": 1592.72,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 2000
+}
+],
+"capNhat": "2026-09-29",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "32x43"
+},
+{
+"ma": "GDC-OJIA4+",
+"tenKV": "[NVL] Giấy decal in nhanh OJI dày A4+ (33.30x35.30cm) (Tờ)",
+"ten": "Giấy decal in nhanh OJI dày A4+ (33.30x35.30cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 1360.63,
+"giaTruocVat": 1360.63,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 4000
+}
+],
+"capNhat": "2026-09-29",
+"soLan": 2,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "33.30x35.30"
+},
+{
+"ma": "GDC-PPKTA4+",
+"tenKV": "[NVL] Giấy decal in nhanh PP K TALK A4+ (33.30x35.30cm) (Tờ)",
+"ten": "Giấy decal in nhanh PP K TALK A4+ (33.30x35.30cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 2513.76,
+"giaTruocVat": 2513.76,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 1000
+}
+],
+"capNhat": "2026-07-08",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "33.30x35.30"
+},
+{
+"ma": "GDC-XBA4+",
+"tenKV": "[NVL] Giấy decal in nhanh xi bạc 25 mic A4+ (33.30x35.30cm) (Tờ)",
+"ten": "Giấy decal in nhanh xi bạc 25 mic A4+ (33.30x35.30cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 2327.47,
+"giaTruocVat": 2327.47,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 1000
+}
+],
+"capNhat": "2026-09-29",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "33.30x35.30"
+},
+{
+"ma": "GDC-DVA5+",
+"tenKV": "[NVL] Giấy decal đế vàng size A5+ (18x35.3cm) (Tờ)",
+"ten": "Giấy decal đế vàng size A5+ (18x35.3cm)",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 559.03,
+"giaTruocVat": 559.03,
+"ncc": "Công ty CP Giấy decal Nam Hưng",
+"nccKV": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nccs": [
+{
+"n": "Công ty CP Giấy decal Nam Hưng",
+"q": 2000
+}
+],
+"capNhat": "2026-09-29",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "18x35.3"
+},
+{
+"ma": "C350OFS-A4-1",
+"tenKV": "Giấy in ofset C350 A4 (1 tờ)",
+"ten": "Giấy in ofset C350 A4",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 485,
+"giaTruocVat": 485,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1000
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "C350OFS-32,5-1",
+"tenKV": "Giấy in ofset C350 khổ 32,5 (1 tờ)",
+"ten": "Giấy in ofset C350 khổ 32,5",
+"nhom": "Giấy – decal",
+"dvt": "Tờ",
+"gia": 750.4,
+"giaTruocVat": 750.4,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 2000
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Decal115-P-50",
+"tenKV": "Hàng bán – Giấy decal 115gsm dành cho máy in (xấp 50)",
+"ten": "Hàng bán – Giấy decal 115gsm dành cho máy in",
+"nhom": "Giấy – decal",
+"dvt": "Xấp 50 tờ",
+"gia": 47000,
+"giaTruocVat": 47000,
+"ncc": "Công ty TNHH MTV Mạnh Tài (giấy, mực, máy in)",
+"nccKV": "Công ty TNHH MTV DV TM Mạnh Tài - Giấy, Mực, Máy In",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mạnh Tài (giấy, mực, máy in)",
+"q": 128
+}
+],
+"capNhat": "2026-09-05",
+"soLan": 1,
+"slGanNhat": 128,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Decal115-IN-50",
+"tenKV": "Hàng in – Giấy decal 115gsm dành cho máy in (xấp 50)",
+"ten": "Hàng in – Giấy decal 115gsm dành cho máy in",
+"nhom": "Giấy – decal",
+"dvt": "Xấp 50 tờ",
+"gia": 47000,
+"giaTruocVat": 47000,
+"ncc": "Công ty TNHH MTV Mạnh Tài (giấy, mực, máy in)",
+"nccKV": "Công ty TNHH MTV DV TM Mạnh Tài - Giấy, Mực, Máy In",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mạnh Tài (giấy, mực, máy in)",
+"q": 56
+}
+],
+"capNhat": "2026-09-03",
+"soLan": 1,
+"slGanNhat": 56,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Hop005",
+"tenKV": "Hộp đóng hàng 10x6x6cm (Hộp)",
+"ten": "Hộp 10x6x6",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 648,
+"giaTruocVat": 600,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 6000
+},
+{
+"n": "Công ty TNHH SX & TM Gutamo",
+"q": 2000
+}
+],
+"capNhat": "2026-12-24",
+"soLan": 4,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp nhỏ"
+],
+"size": "10x6x6"
+},
+{
+"ma": "Hop007",
+"tenKV": "Hộp đóng hàng 12x12x6cm (Hộp)",
+"ten": "Hộp 12x12x6",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 1060,
+"giaTruocVat": 1060,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 4000
+},
+{
+"n": "Công ty TNHH SX & TM Gutamo",
+"q": 2000
+}
+],
+"capNhat": "2026-11-30",
+"soLan": 3,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp vuông"
+],
+"size": "12x12x6"
+},
+{
+"ma": "Hop009",
+"tenKV": "Hộp đóng hàng 15x10x5 (Hộp)",
+"ten": "Hộp 15x10x5",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 1123.2,
+"giaTruocVat": 1040,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 6000
+},
+{
+"n": "Công ty TNHH SX & TM Gutamo",
+"q": 2000
+}
+],
+"capNhat": "2026-12-24",
+"soLan": 4,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp 2"
+],
+"size": "15x10x5"
+},
+{
+"ma": "Hop006",
+"tenKV": "Hộp đóng hàng 8x8x12cm (Hộp)",
+"ten": "Hộp 8x8x12",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 810,
+"giaTruocVat": 750,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 8000
+},
+{
+"n": "Công ty TNHH SX & TM Gutamo",
+"q": 3000
+}
+],
+"capNhat": "2026-12-24",
+"soLan": 5,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp blindbox",
+"blindbox"
+],
+"size": "8x8x12"
+},
+{
+"ma": "Hop001",
+"tenKV": "Hộp đóng hàng Dẹt 20x12x8cm ( Hộp Dùng Nội Bộ) (Hộp)",
+"ten": "Hộp dẹt 20x12x8",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 1425.6,
+"giaTruocVat": 1320,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 6000
+},
+{
+"n": "Công ty TNHH SX & TM Gutamo",
+"q": 2000
+}
+],
+"capNhat": "2026-12-24",
+"soLan": 4,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp lớn"
+],
+"size": "20x12x8"
+},
+{
+"ma": "Hop002",
+"tenKV": "Hộp đóng hàng Dẹt 25x18x3cm (Hộp)",
+"ten": "Hộp dẹt 25x18x3",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 1560,
+"giaTruocVat": 1560,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 2570
+}
+],
+"capNhat": "2026-11-30",
+"soLan": 1,
+"slGanNhat": 2570,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp A5"
+],
+"size": "25x18x3"
+},
+{
+"ma": "Hop004",
+"tenKV": "Hộp đóng hàng Dẹt 34x29x5cm (Hộp)",
+"ten": "Hộp dẹt 34x29x5",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 3663.36,
+"giaTruocVat": 3392,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 4101
+}
+],
+"capNhat": "2026-12-11",
+"soLan": 2,
+"slGanNhat": 2115,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp A3"
+],
+"size": "34x29x5"
+},
+{
+"ma": "Hop003",
+"tenKV": "Hộp đóng hàng Dẹt 35x25x3cm (Hộp)",
+"ten": "Hộp dẹt 35x25x3",
+"nhom": "Hộp",
+"dvt": "Hộp",
+"gia": 2756.16,
+"giaTruocVat": 2552,
+"ncc": "Công ty TNHH Zador (thùng hộp)",
+"nccKV": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 1983
+}
+],
+"capNhat": "2026-12-11",
+"soLan": 1,
+"slGanNhat": 1983,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hộp A4"
+],
+"size": "35x25x3"
+},
+{
+"ma": "DCChotMang",
+"tenKV": "Chốt màng lõi to máy Hupu (Cái)",
+"ten": "Chốt màng lõi to máy Hupu",
+"nhom": "Khác",
+"dvt": "Cái",
+"gia": 194400,
+"giaTruocVat": 180000,
+"ncc": "Vũ Gia (sửa, bảo trì máy)",
+"nccKV": "Vũ Gia - Sửa bảo trì máy",
+"nccs": [
+{
+"n": "Vũ Gia (sửa, bảo trì máy)",
+"q": 4
+}
+],
+"capNhat": "2026-12-21",
+"soLan": 1,
+"slGanNhat": 4,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "dayquaitui-Do",
+"tenKV": "Dây Quai Túi Đỏ (Cái)",
+"ten": "Dây quai túi đỏ",
+"nhom": "Khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 1000
+}
+],
+"capNhat": "2026-12-04",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"dây quai"
+],
+"size": ""
+},
+{
+"ma": "HFull-3-kg",
+"tenKV": "[NVL] Màng Hologram Full lõi 3inch - Holo Full (Trơn) (kg)",
+"ten": "Màng Hologram Full lõi 3inch - Holo Full (Trơn)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 165000,
+"giaTruocVat": 165000,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 19.8
+}
+],
+"capNhat": "2026-08-29",
+"soLan": 1,
+"slGanNhat": 19.8,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Mo-1-Cuon",
+"tenKV": "[NVL] Màng Mờ cuộn nhỏ lõi 1inch - Mờ 1inch (Cuộn)",
+"ten": "Màng Mờ cuộn nhỏ lõi 1inch - Mờ 1inch",
+"nhom": "Màng – băng keo",
+"dvt": "Cuộn",
+"gia": 860000,
+"giaTruocVat": 860000,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 2
+}
+],
+"capNhat": "2026-08-29",
+"soLan": 1,
+"slGanNhat": 2,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Bong-3-kg",
+"tenKV": "[NVL] Màng Bóng cuộn lớn lõi 3inch - Bóng 3inch (kg)",
+"ten": "Màng bóng 3 inch (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 81000,
+"giaTruocVat": 75000,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 24.7
+}
+],
+"capNhat": "2026-10-15",
+"soLan": 1,
+"slGanNhat": 24.7,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"màng bóng"
+],
+"size": ""
+},
+{
+"ma": "MC-CAT-125x145",
+"tenKV": "Màng co cắt 125x145 (kg)",
+"ten": "Màng co cắt 125x145 (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 60000,
+"giaTruocVat": 60000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 18.3
+}
+],
+"capNhat": "2026-12-03",
+"soLan": 1,
+"slGanNhat": 18.3,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"màng co 125x145"
+],
+"size": "125x145"
+},
+{
+"ma": "MC-CAT-165x240",
+"tenKV": "Màng co cắt 165x240 (kg)",
+"ten": "Màng co cắt 165x240 (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 60000,
+"giaTruocVat": 60000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 10.4
+}
+],
+"capNhat": "2026-12-03",
+"soLan": 1,
+"slGanNhat": 10.4,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"màng co 165x240"
+],
+"size": "165x240"
+},
+{
+"ma": "MC-CAT-85x120",
+"tenKV": "Màng co cắt 85x120 (kg)",
+"ten": "Màng co cắt 85x120 (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 60000,
+"giaTruocVat": 60000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 22.4
+}
+],
+"capNhat": "2026-12-03",
+"soLan": 1,
+"slGanNhat": 22.4,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"màng co 85x120"
+],
+"size": "85x120"
+},
+{
+"ma": "MC-CAT-95x120",
+"tenKV": "Màng co cắt 95x120 (kg)",
+"ten": "Màng co cắt 95x120 (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 60000,
+"giaTruocVat": 60000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 12.2
+}
+],
+"capNhat": "2026-12-03",
+"soLan": 1,
+"slGanNhat": 12.2,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"màng co 95x120"
+],
+"size": "95x120"
+},
+{
+"ma": "HCheo-3-kg",
+"tenKV": "[NVL] Màng Hologram Chéo lõi 3inch - Holo Chéo (kg)",
+"ten": "Màng hologram chéo 3 inch (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 165000,
+"giaTruocVat": 165000,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 26.3
+}
+],
+"capNhat": "2026-12-01",
+"soLan": 1,
+"slGanNhat": 26.3,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"hologram chéo"
+],
+"size": ""
+},
+{
+"ma": "CuonMang-KimTuyenCat-50m",
+"tenKV": "Cuộn màng Kim Tuyến Cát 50m khổ 32cm (Cuộn)",
+"ten": "Màng kim tuyến cát 50m",
+"nhom": "Màng – băng keo",
+"dvt": "Cuộn",
+"gia": 210600,
+"giaTruocVat": 195000,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 41
+}
+],
+"capNhat": "2026-11-04",
+"soLan": 2,
+"slGanNhat": 20,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"kim tuyến cát"
+],
+"size": ""
+},
+{
+"ma": "KimTuyen-3",
+"tenKV": "[NVL] Màng Kim Tuyến lõi 3inch - Kim Tuyến 3 (mét tới, khổ 0.3-0.32)",
+"ten": "Màng kim tuyến lõi 3inch (mét tới, khổ 0,3–0,32)",
+"nhom": "Màng – băng keo",
+"dvt": "Mét",
+"gia": 4225,
+"giaTruocVat": 4225,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 1000
+}
+],
+"capNhat": "2026-08-29",
+"soLan": 1,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Mo-3-Kg",
+"tenKV": "[NVL] Màng Mờ cuộn lớn lõi 3inch - Mờ 3inch (kg)",
+"ten": "Màng mờ 3 inch (kg)",
+"nhom": "Màng – băng keo",
+"dvt": "kg",
+"gia": 80000,
+"giaTruocVat": 80000,
+"ncc": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"nccKV": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nccs": [
+{
+"n": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"q": 152.4
+}
+],
+"capNhat": "2026-12-01",
+"soLan": 5,
+"slGanNhat": 27.2,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"màng mờ"
+],
+"size": ""
+},
+{
+"ma": "plasticA4",
+"tenKV": "[NVL] Màng ép plastic A4 yidu 150mic (Tờ)",
+"ten": "Màng ép plastic A4",
+"nhom": "Màng – băng keo",
+"dvt": "Tờ",
+"gia": 1440,
+"giaTruocVat": 1440,
+"ncc": "Công ty TNHH An Mộc Lam",
+"nccKV": "Công ty TNHH An Mộc Lam",
+"nccs": [
+{
+"n": "HKD Vạn Nguyễn (plastic)",
+"q": 8500
+},
+{
+"n": "Công ty TNHH An Mộc Lam",
+"q": 2000
+}
+],
+"capNhat": "2026-11-12",
+"soLan": 6,
+"slGanNhat": 1800,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"plastic",
+"ép plastic"
+],
+"size": ""
+},
+{
+"ma": "ChongSoc20cm",
+"tenKV": "Cuộn xốp chống sốc ngang 20cm (Hộp)",
+"ten": "Xốp chống sốc 20cm",
+"nhom": "Màng – băng keo",
+"dvt": "Hộp",
+"gia": 55851.42,
+"giaTruocVat": 51714.28,
+"ncc": "Công ty TNHH MTV Vũ Kiến",
+"nccKV": "CÔNG TY TNHH MTV VŨ KIẾN",
+"nccs": [
+{
+"n": "Công ty TNHH Zador (thùng hộp)",
+"q": 79
+},
+{
+"n": "Công ty TNHH MTV Vũ Kiến",
+"q": 35
+},
+{
+"n": "Công ty TNHH SX & TM Gutamo",
+"q": 10
+}
+],
+"capNhat": "2026-12-23",
+"soLan": 6,
+"slGanNhat": 35,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bóng khí 20cm",
+"chống sốc"
+],
+"size": ""
+},
+{
+"ma": "PHH44",
+"tenKV": "[NVL] Bộ phôi huy hiệu nhựa - 44mm (Bộ)",
+"ten": "Bộ phôi huy hiệu nhựa - 44mm",
+"nhom": "Phôi – NVL",
+"dvt": "Bộ",
+"gia": 1000,
+"giaTruocVat": 1000,
+"ncc": "Ngọc Hân Shop (Group Zalo)",
+"nccKV": "Ngọc Hân Shop (Group Zalo)",
+"nccs": [
+{
+"n": "Ngọc Hân Shop (Group Zalo)",
+"q": 14000
+}
+],
+"capNhat": "2026-09-29",
+"soLan": 4,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "PHH58",
+"tenKV": "[NVL] Bộ phôi huy hiệu nhựa - 58mm (Bộ)",
+"ten": "Bộ phôi huy hiệu nhựa - 58mm",
+"nhom": "Phôi – NVL",
+"dvt": "Bộ",
+"gia": 1728,
+"giaTruocVat": 1600,
+"ncc": "Ngọc Hân Shop (Group Zalo)",
+"nccKV": "Ngọc Hân Shop (Group Zalo)",
+"nccs": [
+{
+"n": "Ngọc Hân Shop (Group Zalo)",
+"q": 25000
+}
+],
+"capNhat": "2026-12-26",
+"soLan": 7,
+"slGanNhat": 2000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "PMicaTron-1c",
+"tenKV": "[NVL] Phôi Móc Khoá Mica Tròn (Ø4.5cm) - 1 cái (cái)",
+"ten": "Phôi Móc Khoá Mica Tròn (Ø4.5cm) - 1 cái",
+"nhom": "Phôi – NVL",
+"dvt": "Cái",
+"gia": 1154.58,
+"giaTruocVat": 1154.58,
+"ncc": "NCC Móc khoá Mica",
+"nccKV": "NCC Móc khoá Mica",
+"nccs": [
+{
+"n": "NCC Móc khoá Mica",
+"q": 10000
+}
+],
+"capNhat": "2026-09-03",
+"soLan": 1,
+"slGanNhat": 10000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "PMicaCN-1c",
+"tenKV": "[NVL] Phôi móc khóa Mica Chữ nhật thường - 1 cái (cái)",
+"ten": "Phôi móc khóa Mica Chữ nhật thường - 1 cái",
+"nhom": "Phôi – NVL",
+"dvt": "Cái",
+"gia": 1154.58,
+"giaTruocVat": 1154.58,
+"ncc": "NCC Móc khoá Mica",
+"nccKV": "NCC Móc khoá Mica",
+"nccs": [
+{
+"n": "NCC Móc khoá Mica",
+"q": 10000
+}
+],
+"capNhat": "2026-09-03",
+"soLan": 1,
+"slGanNhat": 10000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Pmicavuong-1c",
+"tenKV": "[NVL] Phôi móc khóa Mica Hình vuông - 1 cái (cái)",
+"ten": "Phôi móc khóa Mica Hình vuông - 1 cái",
+"nhom": "Phôi – NVL",
+"dvt": "Cái",
+"gia": 1154.58,
+"giaTruocVat": 1154.58,
+"ncc": "NCC Móc khoá Mica",
+"nccKV": "NCC Móc khoá Mica",
+"nccs": [
+{
+"n": "NCC Móc khoá Mica",
+"q": 10000
+}
+],
+"capNhat": "2026-09-03",
+"soLan": 1,
+"slGanNhat": 10000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "foam3mm-A4",
+"tenKV": "[NVL] Tấm foam 3mm size A4 (1 tấm) (Tấm A4)",
+"ten": "Tấm foam 3mm size A4 (1 tấm)",
+"nhom": "Phôi – NVL",
+"dvt": "Tấm A4",
+"gia": 3275,
+"giaTruocVat": 3275,
+"ncc": "HKD Lâm Quốc Minh (foam)",
+"nccKV": "HKD LÂM QUỐC MINH - Foam",
+"nccs": [
+{
+"n": "HKD Lâm Quốc Minh (foam)",
+"q": 200
+}
+],
+"capNhat": "2026-08-27",
+"soLan": 1,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "foam5mm-A4",
+"tenKV": "[NVL] Tấm foam 5mm size A4 (1 tấm) (Tấm A4)",
+"ten": "Tấm foam 5mm size A4 (1 tấm)",
+"nhom": "Phôi – NVL",
+"dvt": "Tấm A4",
+"gia": 4125,
+"giaTruocVat": 4125,
+"ncc": "HKD Lâm Quốc Minh (foam)",
+"nccKV": "HKD LÂM QUỐC MINH - Foam",
+"nccs": [
+{
+"n": "HKD Lâm Quốc Minh (foam)",
+"q": 80
+}
+],
+"capNhat": "2026-08-27",
+"soLan": 1,
+"slGanNhat": 80,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "KAS102150-35pKD",
+"tenKV": "[THE KAS] - XẤP 35 BỌC BÀI THE KAS 102x150mm (Xấp)",
+"ten": "Sleeve 102x150 xấp 35",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3600,
+"giaTruocVat": 3600,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 956
+}
+],
+"capNhat": "2026-12-18",
+"soLan": 2,
+"slGanNhat": 458,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 102x150"
+],
+"size": "102x150"
+},
+{
+"ma": "KAS110160-32pKD",
+"tenKV": "[THE KAS] - XẤP 32 BỌC BÀI THE KAS 110x160mm (Xấp)",
+"ten": "Sleeve 110x160 xấp 32",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3420,
+"giaTruocVat": 3420,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1970
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 2,
+"slGanNhat": 1240,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 110x160"
+],
+"size": "110x160"
+},
+{
+"ma": "KAS5790",
+"tenKV": "BỌC BÀI THE KAS 57x90mm (kg) (KG)",
+"ten": "Sleeve 57x90 (kg)",
+"nhom": "Sleeve",
+"dvt": "kg",
+"gia": 82000,
+"giaTruocVat": 82000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 70
+}
+],
+"capNhat": "2026-12-26",
+"soLan": 3,
+"slGanNhat": 20,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"5790 kg"
+],
+"size": "57x90"
+},
+{
+"ma": "KAS5790-100pKD",
+"tenKV": "[THE KAS] - XẤP 100 BỌC BÀI THE KAS 57x90mm (Xấp)",
+"ten": "Sleeve 57x90 xấp 100",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3644.07,
+"giaTruocVat": 3644.07,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1428
+},
+{
+"n": "Sản xuất bài 368",
+"q": 352
+}
+],
+"capNhat": "2026-10-22",
+"soLan": 4,
+"slGanNhat": 708,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 57x90",
+"5790"
+],
+"size": "57x90",
+"macDinh": true
+},
+{
+"ma": "KAS60100-85pKD",
+"tenKV": "[THE KAS] - XẤP 85 BỌC BÀI THE KAS 60x100mm (Xấp)",
+"ten": "Sleeve 60x100 xấp 85",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3876.52,
+"giaTruocVat": 3876.52,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1320
+}
+],
+"capNhat": "2026-10-01",
+"soLan": 1,
+"slGanNhat": 1320,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 60x100"
+],
+"size": "60x100"
+},
+{
+"ma": "KAS6190-100pKD",
+"tenKV": "[THE KAS] - XẤP 100 BỌC BÀI THE KAS 61x90mm (Xấp)",
+"ten": "Sleeve 61x90 xấp 100",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3870,
+"giaTruocVat": 3870,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1082
+}
+],
+"capNhat": "2026-11-28",
+"soLan": 1,
+"slGanNhat": 1082,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 61x90",
+"6190"
+],
+"size": "61x90"
+},
+{
+"ma": "KAS6590-100pKD",
+"tenKV": "[THE KAS] - XẤP 100 BỌC BÀI THE KAS 65x90mm (Xấp)",
+"ten": "Sleeve 65x90 xấp 100",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3870.89,
+"giaTruocVat": 3870.89,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1453
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 1,
+"slGanNhat": 1453,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 65x90",
+"6590"
+],
+"size": "65x90",
+"macDinh": true
+},
+{
+"ma": "KAS6590-85pKD",
+"tenKV": "[THE KAS] - XẤP 85 BỌC BÀI THE KAS 65x90mm (Xấp)",
+"ten": "Sleeve 65x90 xấp 85",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3871.5,
+"giaTruocVat": 3871.5,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1144
+},
+{
+"n": "Sản xuất bài 368",
+"q": 75
+}
+],
+"capNhat": "2026-10-01",
+"soLan": 2,
+"slGanNhat": 1144,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"6590 xấp 85"
+],
+"size": "65x90"
+},
+{
+"ma": "KAS72120-65pKD",
+"tenKV": "[THE KAS] - XẤP 65 BỌC BÀI THE KAS 72x120mm (Xấp)",
+"ten": "Sleeve 72x120 xấp 65",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 3600,
+"giaTruocVat": 3600,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1098
+},
+{
+"n": "Sản xuất bài 368",
+"q": 15
+}
+],
+"capNhat": "2026-12-26",
+"soLan": 3,
+"slGanNhat": 520,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"bọc bài 72x120"
+],
+"size": "72x120"
+},
+{
+"ma": "S579",
+"tenKV": "Sleeves TheKas 5.7x9cm -100p (Xấp)",
+"ten": "Sleeves TheKas 5.7x9cm -100p",
+"nhom": "Sleeve",
+"dvt": "Xấp",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 220
+}
+],
+"capNhat": "2026-08-21",
+"soLan": 1,
+"slGanNhat": 220,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "5.7x9"
+},
+{
+"ma": "BLINDBOX-1",
+"tenKV": "Bộ trò chơi BLINDBOX CẤP 1 (Bộ)",
+"ten": "Bộ trò chơi BLINDBOX CẤP 1",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất BLINDBOX",
+"nccKV": "Sản xuất BLINDBOX",
+"nccs": [
+{
+"n": "Sản xuất BLINDBOX",
+"q": 5695
+}
+],
+"capNhat": "2026-07-10",
+"soLan": 8,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BLINDBOX-1A",
+"tenKV": "Bộ trò chơi BLINDBOX CẤP 1A (Bộ)",
+"ten": "Bộ trò chơi BLINDBOX CẤP 1A",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất BLINDBOX",
+"nccKV": "Sản xuất BLINDBOX",
+"nccs": [
+{
+"n": "Sản xuất BLINDBOX",
+"q": 1500
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 2,
+"slGanNhat": 1000,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "BLINDBOX-2",
+"tenKV": "Bộ trò chơi BLINDBOX CẤP 2 (Bộ)",
+"ten": "Bộ trò chơi BLINDBOX CẤP 2",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất BLINDBOX",
+"nccKV": "Sản xuất BLINDBOX",
+"nccs": [
+{
+"n": "Sản xuất BLINDBOX",
+"q": 500
+}
+],
+"capNhat": "2026-07-10",
+"soLan": 1,
+"slGanNhat": 500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TAROT-C",
+"tenKV": "Bộ trò chơi CENTENNIAL TAROT- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi CENTENNIAL TAROT",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 87
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 87,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TAROT-1",
+"tenKV": "Bộ trò chơi Chariot tarot The KAS hộp thường- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi Chariot tarot The KAS hộp thường",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 15
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 15,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "DCT-2",
+"tenKV": "Bộ trò chơi Cờ Doanh Chủ Trẻ (Hộp trắng) - Scale-Up- LOẠI CŨ (Bộ)",
+"ten": "Bộ trò chơi Cờ Doanh Chủ Trẻ (Hộp trắng) - Scale-Up- LOẠI CŨ",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 5
+}
+],
+"capNhat": "2026-06-04",
+"soLan": 1,
+"slGanNhat": 5,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "L-2",
+"tenKV": "Bộ trò chơi LỜI NHẮN TỪ VŨ TRỤ (Ver Xanh)- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi LỜI NHẮN TỪ VŨ TRỤ (Ver Xanh)",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 60
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 60,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "MeX",
+"tenKV": "Bộ trò chơi MEME 40 LÁ- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi MEME 40 LÁ",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 40
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 40,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "MS-N66",
+"tenKV": "Bộ trò chơi MS Nocturne 66 lá- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi MS Nocturne 66 lá",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 35
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 35,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "MS-N66-L",
+"tenKV": "Bộ trò chơi MS Nocturne 66 lá hộp lớn- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi MS Nocturne 66 lá hộp lớn",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 15
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 15,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "CHAO5",
+"tenKV": "Bộ trò chơi Người Thảnh Thơi 165 lá- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi Người Thảnh Thơi 165 lá",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 15
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 15,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "NMT-M",
+"tenKV": "Bộ trò chơi Nhấp môi thôi ver Môi- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi Nhấp môi thôi ver Môi",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 5
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 5,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Me3-50",
+"tenKV": "Bộ trò chơi meme3 (học đường) - 50 lá- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi meme3 (học đường) - 50 lá",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 40
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 40,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "Me4",
+"tenKV": "Bộ trò chơi meme4 160 lá- THÀNH PHẨM (Bộ)",
+"ten": "Bộ trò chơi meme4 160 lá",
+"nhom": "Thành phẩm",
+"dvt": "Bộ",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Sản xuất bài 368",
+"nccKV": "SẢN XUẤT BÀI 368",
+"nccs": [
+{
+"n": "Sản xuất bài 368",
+"q": 15
+}
+],
+"capNhat": "2026-09-08",
+"soLan": 1,
+"slGanNhat": 15,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-CA",
+"tenKV": "Cuốn Sổ tay chép kinh Cầu An (CUỐN)",
+"ten": "Cuốn Sổ tay chép kinh Cầu An",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1018
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 1,
+"slGanNhat": 1018,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-DS",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Dược Sư (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Dược Sư",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1020
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 1,
+"slGanNhat": 1020,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-NMADDP",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Nam Mô A Di Đà Phật (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Nam Mô A Di Đà Phật",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1020
+}
+],
+"capNhat": "2026-05-14",
+"soLan": 1,
+"slGanNhat": 1020,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-SH",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Sám Hối (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Sám Hối",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1010
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 1,
+"slGanNhat": 1010,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-VLBH",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Vu Lan Báo Hiếu (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Vu Lan Báo Hiếu",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1020
+}
+],
+"capNhat": "2026-05-15",
+"soLan": 1,
+"slGanNhat": 1020,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-DT-HA",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Địa Tạng-HẠ (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Địa Tạng-HẠ",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1020
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 1,
+"slGanNhat": 1020,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-DT-TRUNG",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Địa Tạng-TRUNG (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Địa Tạng-TRUNG",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1020
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 1,
+"slGanNhat": 1020,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TP-STCK-DT-THUONG",
+"tenKV": "TP_Cuốn Sổ tay chép kinh Địa Tạng-Thượng (CUỐN)",
+"ten": "TP_Cuốn Sổ tay chép kinh Địa Tạng-Thượng",
+"nhom": "Thành phẩm",
+"dvt": "Cuốn",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 1020
+}
+],
+"capNhat": "2026-05-15",
+"soLan": 1,
+"slGanNhat": 1020,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": ""
+},
+{
+"ma": "TDM100150mm-100g",
+"tenKV": "Túi dán miệng 10x15cm - 100g (Xấp)",
+"ten": "Túi 10x15 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7600,
+"giaTruocVat": 7600,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 3283
+}
+],
+"capNhat": "2026-12-18",
+"soLan": 13,
+"slGanNhat": 383,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1015"
+],
+"size": "10x15"
+},
+{
+"ma": "TDM110160mm-100g",
+"tenKV": "Túi dán miệng 11x16cm - 100g (Xấp)",
+"ten": "Túi 11x16 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7600,
+"giaTruocVat": 7600,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 2657
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 7,
+"slGanNhat": 500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1116"
+],
+"size": "11x16"
+},
+{
+"ma": "TDM120200mm-100g",
+"tenKV": "Túi dán miệng 12x20cm - 100g (Xấp)",
+"ten": "Túi 12x20 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 6900,
+"giaTruocVat": 6900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1798
+},
+{
+"n": "Sản xuất bài 368",
+"q": 100
+}
+],
+"capNhat": "2026-12-18",
+"soLan": 10,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1220"
+],
+"size": "12x20",
+"macDinh": true
+},
+{
+"ma": "TDM120200mm-1kg",
+"tenKV": "Túi dán miệng 12x20cm - 1kg (Xấp)",
+"ten": "Túi 12x20 (1kg)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 67000,
+"giaTruocVat": 67000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 10
+}
+],
+"capNhat": "2026-11-25",
+"soLan": 1,
+"slGanNhat": 10,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"12x20 1kg"
+],
+"size": "12x20"
+},
+{
+"ma": "TDM130180mm-100g",
+"tenKV": "Túi dán miệng 13x18cm - 100g (Xấp)",
+"ten": "Túi 13x18 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 6900,
+"giaTruocVat": 6900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 5894
+}
+],
+"capNhat": "2026-12-18",
+"soLan": 12,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1318"
+],
+"size": "13x18"
+},
+{
+"ma": "TDM140200mm-100g",
+"tenKV": "Túi dán miệng 14x20cm - 100g (Xấp)",
+"ten": "Túi 14x20 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 6900,
+"giaTruocVat": 6900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 3791
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 11,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1420"
+],
+"size": "14x20"
+},
+{
+"ma": "TDM160230mm-100g",
+"tenKV": "Túi dán miệng 16x23cm - 100g (Xấp)",
+"ten": "Túi 16x23 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 6900,
+"giaTruocVat": 6900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 4694
+}
+],
+"capNhat": "2026-12-18",
+"soLan": 13,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1623"
+],
+"size": "16x23"
+},
+{
+"ma": "TDM170230mm-1kg",
+"tenKV": "TÚI DÁN MIỆNG SIZE 1723 ( KG) (kg)",
+"ten": "Túi 17x23 (1kg)",
+"nhom": "Túi dán miệng",
+"dvt": "kg",
+"gia": 65000,
+"giaTruocVat": 65000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 50
+}
+],
+"capNhat": "2026-09-14",
+"soLan": 1,
+"slGanNhat": 50,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1723"
+],
+"size": "17x23"
+},
+{
+"ma": "TDM170280mm-100g",
+"tenKV": "Túi dán miệng 17x28cm - 100g (Xấp)",
+"ten": "Túi 17x28 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 6900,
+"giaTruocVat": 6900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1496
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 5,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1728",
+"TDM1728-2"
+],
+"size": "17x28"
+},
+{
+"ma": "TDM180280mm-100g",
+"tenKV": "Túi dán miệng 18x28cm - 100g (Xấp)",
+"ten": "Túi 18x28 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 6900,
+"giaTruocVat": 6900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 2600
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 9,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm1828"
+],
+"size": "18x28"
+},
+{
+"ma": "TDM200280mm-1kg",
+"tenKV": "TÚI DÁN MIỆNG 2028 ( KG) (KG)",
+"ten": "Túi 20x28 (1kg)",
+"nhom": "Túi dán miệng",
+"dvt": "kg",
+"gia": 55000,
+"giaTruocVat": 55000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 50
+}
+],
+"capNhat": "2026-09-14",
+"soLan": 1,
+"slGanNhat": 50,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm2028"
+],
+"size": "20x28"
+},
+{
+"ma": "TDM2037",
+"tenKV": "Túi dán miệng 20x37cm - 100g (Xấp) (XẤP)",
+"ten": "Túi 20x37 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 5900,
+"giaTruocVat": 5900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 200
+}
+],
+"capNhat": "2026-10-15",
+"soLan": 1,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm2037"
+],
+"size": "20x37"
+},
+{
+"ma": "TDM220300mm-100g",
+"tenKV": "Túi dán miệng 22x30cm - 100g (Xấp)",
+"ten": "Túi 22x30 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 5900,
+"giaTruocVat": 5900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 2432
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 9,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm2230"
+],
+"size": "22x30"
+},
+{
+"ma": "TDM240300mm-100g",
+"tenKV": "Túi dán miệng 24x30cm - 100g (Xấp)",
+"ten": "Túi 24x30 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 5900,
+"giaTruocVat": 5900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1300
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 6,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm2430"
+],
+"size": "24x30"
+},
+{
+"ma": "TDM260330mm-100g",
+"tenKV": "Túi dán miệng 26x33cm - 100g (Xấp)",
+"ten": "Túi 26x33 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 5900,
+"giaTruocVat": 5900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1000
+}
+],
+"capNhat": "2026-12-03",
+"soLan": 5,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm2633"
+],
+"size": "26x33"
+},
+{
+"ma": "TDM300420mm-100g",
+"tenKV": "Túi dán miệng 30x42cm - 100g (Xấp)",
+"ten": "Túi 30x42 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 5900,
+"giaTruocVat": 5900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1397
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 6,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm30",
+"tdm3042"
+],
+"size": "30x42"
+},
+{
+"ma": "TDM330430mm-1kg",
+"tenKV": "Túi Dán miệng 33x43 cm (kg)",
+"ten": "Túi 33x43 (1kg)",
+"nhom": "Túi dán miệng",
+"dvt": "kg",
+"gia": 55000,
+"giaTruocVat": 55000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 5
+}
+],
+"capNhat": "2026-09-05",
+"soLan": 1,
+"slGanNhat": 5,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm3343"
+],
+"size": "33x43"
+},
+{
+"ma": "TDM60100mm-100g",
+"tenKV": "Túi dán miệng 6x10cm - 100g (Xấp)",
+"ten": "Túi 6x10 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7900,
+"giaTruocVat": 7900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 4200
+}
+],
+"capNhat": "2026-12-26",
+"soLan": 15,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm610"
+],
+"size": "6x10"
+},
+{
+"ma": "TDM60150mm-100g",
+"tenKV": "Túi dán miệng 6x15cm - 100g (Xấp)",
+"ten": "Túi 6x15 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7900,
+"giaTruocVat": 7900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 196
+}
+],
+"capNhat": "2026-11-10",
+"soLan": 1,
+"slGanNhat": 196,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm615"
+],
+"size": "6x15"
+},
+{
+"ma": "TDM70100mm-100g",
+"tenKV": "Túi dán miệng 7x10cm - 100g (Xấp)",
+"ten": "Túi 7x10 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7900,
+"giaTruocVat": 7900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 196
+}
+],
+"capNhat": "2026-11-10",
+"soLan": 1,
+"slGanNhat": 196,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm710"
+],
+"size": "7x10"
+},
+{
+"ma": "TDM70120mm-100g",
+"tenKV": "Túi dán miệng 7x12cm - 100g (Xấp)",
+"ten": "Túi 7x12 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7900,
+"giaTruocVat": 7900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1685
+}
+],
+"capNhat": "2026-12-18",
+"soLan": 5,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm712"
+],
+"size": "7x12"
+},
+{
+"ma": "tdm77-1kg",
+"tenKV": "Túi dán miệng 7x7cm - 50g (1kg)",
+"ten": "Túi 7x7 (1kg)",
+"nhom": "Túi dán miệng",
+"dvt": "kg",
+"gia": 80000,
+"giaTruocVat": 80000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 30.7
+}
+],
+"capNhat": "2026-11-26",
+"soLan": 1,
+"slGanNhat": 30.7,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm77"
+],
+"size": "7x7"
+},
+{
+"ma": "TDM80150mm-100g",
+"tenKV": "Túi dán miệng 8x15cm - 100g (Xấp)",
+"ten": "Túi 8x15 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7900,
+"giaTruocVat": 7900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 3011
+}
+],
+"capNhat": "2026-12-15",
+"soLan": 9,
+"slGanNhat": 600,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm815"
+],
+"size": "8x15"
+},
+{
+"ma": "TDM80210mm-100g",
+"tenKV": "Túi dán miệng 8x21cm - 100g (xấp)",
+"ten": "Túi 8x21 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 8000,
+"giaTruocVat": 8000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 300
+}
+],
+"capNhat": "2026-05-23",
+"soLan": 2,
+"slGanNhat": 200,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm821"
+],
+"size": "8x21"
+},
+{
+"ma": "TDM90160mm-100g",
+"tenKV": "Túi dán miệng 9x16cm - 100g (Xấp)",
+"ten": "Túi 9x16 (100g)",
+"nhom": "Túi dán miệng",
+"dvt": "Xấp",
+"gia": 7900,
+"giaTruocVat": 7900,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 1517
+}
+],
+"capNhat": "2026-12-26",
+"soLan": 7,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"tdm916",
+"TDM916-2"
+],
+"size": "9x16"
+},
+{
+"ma": "ZIPHL030",
+"tenKV": "TÚI ZIP NHÔM HỒNG-12x20cm (Cái)",
+"ten": "TÚI ZIP NHÔM HỒNG-12x20cm",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 781.25,
+"giaTruocVat": 781.25,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 6400
+}
+],
+"capNhat": "2026-12-17",
+"soLan": 1,
+"slGanNhat": 6400,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x20"
+},
+{
+"ma": "TQ-L1225-03",
+"tenKV": "[ĐỘC QUYỀN ÁNH DƯƠNG] Túi giấy đựng quà tặng nắp gập - Size L - 19x27x9cm (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size L - 19x27x9cm",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 970
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 1,
+"slGanNhat": 970,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "19x27x9"
+},
+{
+"ma": "TQ-L1225-17",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size L - 19x27x9cm - Mẫu 17 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size L - 19x27x9cm - Mẫu 17",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 1667
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 1,
+"slGanNhat": 1667,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "19x27x9"
+},
+{
+"ma": "TQ-L1225-05",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size L - 19x27x9cm - Mẫu 5 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size L - 19x27x9cm - Mẫu 5",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 1666
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 1,
+"slGanNhat": 1666,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "19x27x9"
+},
+{
+"ma": "TQ-M1225-10",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size M - 16x22x7cm - Mẫu 10 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size M - 16x22x7cm - Mẫu 10",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 1686
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 1,
+"slGanNhat": 1686,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "16x22x7"
+},
+{
+"ma": "TQ-M1225-05",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size M - 16x22x7cm - Mẫu 5 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size M - 16x22x7cm - Mẫu 5",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 1572
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 1,
+"slGanNhat": 1572,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "16x22x7"
+},
+{
+"ma": "TQ-M1225-09",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size M - 16x22x7cm - Mẫu 9 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size M - 16x22x7cm - Mẫu 9",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 1659
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 1,
+"slGanNhat": 1659,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "16x22x7"
+},
+{
+"ma": "TQ-S1225-10",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 10 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 10",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 660
+},
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 512
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 2,
+"slGanNhat": 660,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-12",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 12 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 12",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 496
+}
+],
+"capNhat": "2026-02-09",
+"soLan": 1,
+"slGanNhat": 496,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-13",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 13 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 13",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 496
+}
+],
+"capNhat": "2026-02-09",
+"soLan": 1,
+"slGanNhat": 496,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-14",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 14 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 14",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 516
+}
+],
+"capNhat": "2026-02-09",
+"soLan": 1,
+"slGanNhat": 516,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-16",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 16 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 16",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 506
+}
+],
+"capNhat": "2026-02-09",
+"soLan": 1,
+"slGanNhat": 506,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-17",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 17 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 17",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 760
+},
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 545
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 2,
+"slGanNhat": 760,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-03",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 3 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 3",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 500
+},
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 100
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 2,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-05",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 5 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 5",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 500
+}
+],
+"capNhat": "2026-02-09",
+"soLan": 1,
+"slGanNhat": 500,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-06",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 6 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 6",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH In ấn Thành Danh",
+"nccKV": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nccs": [
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 486
+}
+],
+"capNhat": "2026-02-09",
+"soLan": 1,
+"slGanNhat": 486,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "TQ-S1225-09",
+"tenKV": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 9 (Cái)",
+"ten": "Túi giấy đựng quà tặng nắp gập - Size S - 12x16x6cm - Mẫu 9",
+"nhom": "Túi khác",
+"dvt": "Cái",
+"gia": 0,
+"giaTruocVat": 0,
+"ncc": "Công ty TNHH MTV Mẫn An Phát",
+"nccKV": "AN PHÁT CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nccs": [
+{
+"n": "Công ty TNHH MTV Mẫn An Phát",
+"q": 520
+},
+{
+"n": "Công ty TNHH In ấn Thành Danh",
+"q": 495
+}
+],
+"capNhat": "2026-09-10",
+"soLan": 2,
+"slGanNhat": 520,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x16x6"
+},
+{
+"ma": "Niemphong17",
+"tenKV": "Túi Niêm Phong Size 17 (KG)",
+"ten": "Túi niêm phong size 17 (kg)",
+"nhom": "Túi khác",
+"dvt": "kg",
+"gia": 55000,
+"giaTruocVat": 55000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 10
+}
+],
+"capNhat": "2026-11-28",
+"soLan": 1,
+"slGanNhat": 10,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"niêm phong 17"
+],
+"size": ""
+},
+{
+"ma": "Niemphong25",
+"tenKV": "Túi Niêm Phong Size 25 (KG)",
+"ten": "Túi niêm phong size 25 (kg)",
+"nhom": "Túi khác",
+"dvt": "kg",
+"gia": 55000,
+"giaTruocVat": 55000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 5
+}
+],
+"capNhat": "2026-11-28",
+"soLan": 1,
+"slGanNhat": 5,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"niêm phong 25"
+],
+"size": ""
+},
+{
+"ma": "tuiquaido30",
+"tenKV": "Túi Xách Quai Đỏ size 30 (kg)",
+"ten": "Túi quai đỏ size 30 (kg)",
+"nhom": "Túi khác",
+"dvt": "kg",
+"gia": 75000,
+"giaTruocVat": 75000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 10
+}
+],
+"capNhat": "2026-11-28",
+"soLan": 1,
+"slGanNhat": 10,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"túi quai đỏ 30"
+],
+"size": ""
+},
+{
+"ma": "tuiquaido35",
+"tenKV": "Túi Xách Quai Đỏ size 35 (kg)",
+"ten": "Túi quai đỏ size 35 (kg)",
+"nhom": "Túi khác",
+"dvt": "kg",
+"gia": 75000,
+"giaTruocVat": 75000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 10
+}
+],
+"capNhat": "2026-11-28",
+"soLan": 1,
+"slGanNhat": 10,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"túi quai đỏ 35"
+],
+"size": ""
+},
+{
+"ma": "Tuden60",
+"tenKV": "Túi Rác Đen Size 60 (kg)",
+"ten": "Túi rác đen size 60 (kg)",
+"nhom": "Túi khác",
+"dvt": "kg",
+"gia": 37000,
+"giaTruocVat": 37000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 90
+}
+],
+"capNhat": "2026-12-26",
+"soLan": 2,
+"slGanNhat": 30,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [
+"túi rác 60"
+],
+"size": ""
+},
+{
+"ma": "TZD1016-2",
+"tenKV": "Túi zip đỏ 10x16cm - 100g (Xấp)",
+"ten": "Túi zip đỏ 10x16 (100g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 6500,
+"giaTruocVat": 6500,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 100
+}
+],
+"capNhat": "2026-08-06",
+"soLan": 1,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "10x16"
+},
+{
+"ma": "TZD1218-2",
+"tenKV": "Túi zip đỏ 12x18cm - 100g (Xấp)",
+"ten": "Túi zip đỏ 12x18 (100g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 6000,
+"giaTruocVat": 6000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 100
+}
+],
+"capNhat": "2026-08-06",
+"soLan": 1,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "12x18"
+},
+{
+"ma": "TZD58",
+"tenKV": "Túi zip đỏ 5x8cm - 50g (Xấp)",
+"ten": "Túi zip đỏ 5x8 (50g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 7000,
+"giaTruocVat": 7000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 100
+}
+],
+"capNhat": "2026-08-31",
+"soLan": 1,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "5x8"
+},
+{
+"ma": "TZD69-2",
+"tenKV": "Túi zip đỏ 6x9cm - 100g (Xấp)",
+"ten": "Túi zip đỏ 6x9 (100g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 7000,
+"giaTruocVat": 7000,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 100
+}
+],
+"capNhat": "2026-08-31",
+"soLan": 1,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "6x9"
+},
+{
+"ma": "TZD711-2",
+"tenKV": "Túi zip đỏ 7x11cm - 100g (Xấp)",
+"ten": "Túi zip đỏ 7x11 (100g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 6500,
+"giaTruocVat": 6500,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 100
+}
+],
+"capNhat": "2026-08-31",
+"soLan": 1,
+"slGanNhat": 100,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "7x11"
+},
+{
+"ma": "TZD813-2",
+"tenKV": "Túi zip đỏ 8x13cm - 100g (48c) (Xấp)",
+"ten": "Túi zip đỏ 8x13 (100g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 6800,
+"giaTruocVat": 6800,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 250
+}
+],
+"capNhat": "2026-09-22",
+"soLan": 1,
+"slGanNhat": 250,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "8x13"
+},
+{
+"ma": "TZD915-2",
+"tenKV": "Túi zip đỏ 9x15cm - 100g (Xấp)",
+"ten": "Túi zip đỏ 9x15 (100g)",
+"nhom": "Túi khác",
+"dvt": "Xấp",
+"gia": 6800,
+"giaTruocVat": 6800,
+"ncc": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"nccKV": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nccs": [
+{
+"n": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"q": 350
+}
+],
+"capNhat": "2026-09-25",
+"soLan": 2,
+"slGanNhat": 250,
+"nguon": "KiotViet – lần nhập gần nhất (quét năm 2026)",
+"goTat": [],
+"size": "9x15"
+}
 ]
