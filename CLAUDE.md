@@ -26,6 +26,7 @@ Người dùng: anh Hiển (kho bán hàng). Trả lời tiếng Việt, ngắn,
 | Trang quy trình 3D | `quy-trinh-3d.html` = https://claude.ai/artifact/RsdYKEmdtuDbC99fU61kiV |
 | Sheet tên gọn 59 mã (đã áp vào app 26/12) | https://claude.ai/artifact/XvnhFyUj1MFSQ5pthoEmde |
 | Danh mục mã | `data/catalog.json` (bản sao db `items/*`, 223 mã quét KiotViet năm 2026). Dựng lại: `python3 tools/kiotviet/build.py` (đọc `scan.tsv`, `lq.txt`, `tengon.tsv`) |
+| Danh sách 34 NCC (mã PRESS/KiotViet, tên gọn, SĐT; không có nợ) | `data/ncc.json` = doc riêng `data/users/<uid>/ncc` (dựng: `python3 tools/ncc/build_ncc.py`). Nguồn: Sheet https://claude.ai/artifact/EfUXQaE2U1mY1Fm53nsyED |
 | Tóm tắt các phiên | `claude/tom-tat-chat/` |
 
 db: `orders/<id>` {id, created, day, ng, po, ncc, han, loai: pre|deb, moi, gap, le, vi, vat, items[{ma,ten,sl,dvt,gia,ncc}], done{}} · `items/<cid(mã)>` {ma, tenKV, ten (tên gọn), nhom, dvt, gia (có VAT), giaTruocVat, ncc, nccKV, nccs[{n,q}], capNhat, soLan, slGanNhat, goTat[], size, macDinh?, nguon} · `ui/mo` {id, at} · `ui/zalo` (cũ, app chỉ đọc để chuyển số sang danh bạ) · `data/users/<uid>/danhba` {map} (danh bạ Zalo riêng từng người: vai trò ketoan/kttruong/quanly/giamdoc/chuhkd/doai/loan/nhanhang, NCC = 'ncc:'+slug).
@@ -41,6 +42,6 @@ Giao diện (26/12): tab Lên đơn / Đơn đang chạy / Danh mục mã / Danh
 ## Đang dở
 - 23 mã (túi quà TQ-*, túi zip đỏ TZD*, ZIPHL030) chưa nạp db: auto mode chặn vì app đang công khai. Chờ anh duyệt / tắt công khai.
 - App public → ai có link (đăng nhập) đọc được đơn, giá, NCC, số Zalo KTT trong `ui/zalo`. Đã đề xuất tắt chia sẻ.
-- SĐT NCC trên KiotViet bị che (****) → anh tự nhập ở tab Danh bạ.
+- Đã nạp 11 số Zalo NCC (di động thật) vào danh bạ riêng. 21 NCC còn lại chưa có Zalo (số tạm, số bàn, hoặc không có số), trong đó có Zador, Gutamo, Bài 368 → anh nhập ở tab Danh bạ.
 - Đề xuất chờ chọn: quy cách thùng · mức tồn tối thiểu.
 - Đơn Zador đã nhận 24/12 (PN001010, 8.013.600đ). Đơn nháp rỗng mxqbbkd2, mxr18oz8 có thể xoá. `dayquaitui-Do` giá 0 cần kiểm.

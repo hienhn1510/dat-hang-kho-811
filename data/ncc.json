@@ -1,0 +1,312 @@
+{
+"list": [
+{
+"ma": "NCCP000001",
+"ten": "Công ty TNHH VPP Nga",
+"kv": "CÔNG TY TNHH VĂN PHÒNG PHẨM NGA",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": ""
+},
+{
+"ma": "NCCP000002",
+"ten": "Công ty TNHH Top Boardgame (PRESS)",
+"kv": "CÔNG TY TNHH TOP BOARDGAME",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": "Có thể trùng với TBG"
+},
+{
+"ma": "NCCP000003",
+"ten": "Công ty CP NC & PT Cộng đồng Ngân Tín",
+"kv": "CÔNG TY CỔ PHẦN NGHIÊN CỨU VÀ PHÁT TRIỂN CỘNG ĐỒNG NGÂN TÍN",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": ""
+},
+{
+"ma": "NCCP000004",
+"ten": "Công ty TNHH Trường Phát Hưng Thịnh",
+"kv": "CÔNG TY TNHH TRƯỜNG PHÁT HƯNG THỊNH",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": ""
+},
+{
+"ma": "NCCP000005",
+"ten": "Công ty TNHH TM Vũ Trí",
+"kv": "CÔNG TY TNHH THƯƠNG MẠI VŨ TRÍ",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": ""
+},
+{
+"ma": "NCCP000006",
+"ten": "Công ty TNHH SX TM Khải Thuận Thành",
+"kv": "CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI KHẢI THUẬN THÀNH",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": ""
+},
+{
+"ma": "NCCP000007",
+"ten": "Công ty CP An Đông Kim",
+"kv": "CÔNG TY CỔ PHẦN AN ĐÔNG KIM",
+"nguon": "PRESS",
+"sdt": "",
+"zalo": false,
+"ghiChu": ""
+},
+{
+"ma": "DALAS",
+"ten": "Công ty CP Dalas Việt Nam",
+"kv": "CÔNG TY CỔ PHẦN DALAS VIỆT NAM",
+"nguon": "KiotViet",
+"sdt": "0373282280",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "NCC000011",
+"ten": "Công ty CP Giấy CP",
+"kv": "CÔNG TY CỔ PHẦN GIẤY CP",
+"nguon": "KiotViet",
+"sdt": "02822266888",
+"zalo": false,
+"ghiChu": "Số bàn – không mở Zalo được"
+},
+{
+"ma": "GIAY_NH",
+"ten": "Công ty CP Giấy decal Nam Hưng",
+"kv": "CÔNG TY CỔ PHẦN GIẤY DECAL NAM HƯNG",
+"nguon": "KiotViet",
+"sdt": "0936589494",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "LV",
+"ten": "CP ĐT SX-XNK Hưng Thịnh (Long Vân – màng cán)",
+"kv": "CÔNG TY CP ĐẦU TƯ SX - XNK HƯNG THỊNH (Long Vân - Màng cán)",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000008",
+"ten": "Công ty TNHH An Mộc Lam",
+"kv": "Công ty TNHH An Mộc Lam",
+"nguon": "KiotViet",
+"sdt": "0382873192",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "BT",
+"ten": "Công ty TNHH Bao bì Bảo Tiên (sleeve)",
+"kv": "Công ty TNHH Bao bì Bảo Tiên - Sleeve",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000006",
+"ten": "Công ty TNHH Giá kệ MHBrothers",
+"kv": "CÔNG TY TNHH GIÁ KỆ MHBROTHERS",
+"nguon": "KiotViet",
+"sdt": "0888464786",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "NCC000010",
+"ten": "Công ty TNHH Giấy in Chợ Lớn",
+"kv": "CÔNG TY TNHH GIẤY IN CHỢ LỚN",
+"nguon": "KiotViet",
+"sdt": "0981500200",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "TD",
+"ten": "Công ty TNHH In ấn Thành Danh",
+"kv": "CÔNG TY TNHH IN ẤN THÀNH DANH",
+"nguon": "KiotViet",
+"sdt": "0888887386",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "MẪN AN PHÁT",
+"ten": "Công ty TNHH MTV Mẫn An Phát",
+"kv": "CÔNG TY TNHH MỘT THÀNH VIÊN SẢN XUẤT THƯƠNG MẠI DỊCH VỤ MẪN AN PHÁT",
+"nguon": "KiotViet",
+"sdt": "0931662139",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "MT",
+"ten": "Công ty TNHH MTV Mạnh Tài (giấy, mực, máy in)",
+"kv": "Công ty TNHH MTV DV TM Mạnh Tài - Giấy, Mực, Máy In",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000012",
+"ten": "Công ty TNHH MTV Vũ Kiến",
+"kv": "CÔNG TY TNHH MTV VŨ KIẾN",
+"nguon": "KiotViet",
+"sdt": "02862769163",
+"zalo": false,
+"ghiChu": "Số bàn – không mở Zalo được"
+},
+{
+"ma": "NCC000007",
+"ten": "Lixu – thủ công mỹ nghệ (Taizhou)",
+"kv": "Công ty TNHH Sản phẩm Thủ công mỹ nghệ Lixu, TP. Taizhou",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "ĐỨC TƯỜNG",
+"ten": "Công ty TNHH SX Ống giấy Đức Tường",
+"kv": "CÔNG TY TNHH SẢN XUẤT ỐNG GIẤY ĐỨC TƯỜNG",
+"nguon": "KiotViet",
+"sdt": "0824504056",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "NCC000004",
+"ten": "Công ty TNHH SX & TM Gutamo",
+"kv": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI GUTAMO",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "SH",
+"ten": "Công ty TNHH Song Hy (mực in)",
+"kv": "CÔNG TY TNHH SONG HY -Mực in",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "TBG",
+"ten": "Công ty TNHH TopBoardGame (KiotViet)",
+"kv": "Công Ty TNHH TopBoardGame",
+"nguon": "KiotViet",
+"sdt": "0337914236",
+"zalo": true,
+"ghiChu": "Có thể trùng với NCCP000002"
+},
+{
+"ma": "ZD",
+"ten": "Công ty TNHH Zador (thùng hộp)",
+"kv": "Công ty TNHH ZADOR - THÙNG HỘP",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "FAM",
+"ten": "HKD Lâm Quốc Minh (foam)",
+"kv": "HKD LÂM QUỐC MINH - Foam",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "LTY",
+"ten": "HKD Lưu Tiểu Yến (túi, băng keo, màng co)",
+"kv": "HKD LƯU TIỂU YẾN - TÚI, BĂNG KEO, MÀNG CO",
+"nguon": "KiotViet",
+"sdt": "0916680819",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "VN",
+"ten": "HKD Vạn Nguyễn (plastic)",
+"kv": "HKD TRUNG TÂM TMDV VẠN NGUYỄN (Plastic)",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000009",
+"ten": "Nam Nguyễn",
+"kv": "Nam Nguyễn",
+"nguon": "KiotViet",
+"sdt": "0317792499",
+"zalo": false,
+"ghiChu": "SĐT không giống số di động – cần kiểm"
+},
+{
+"ma": "NCC000005",
+"ten": "NCC Móc khoá Mica",
+"kv": "NCC Móc khoá Mica",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000002",
+"ten": "Ngọc Hân Shop (Group Zalo)",
+"kv": "Ngọc Hân Shop (Group Zalo)",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000003",
+"ten": "Sản xuất bài 368",
+"kv": "SẢN XUẤT BÀI 368",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+},
+{
+"ma": "NCC000001",
+"ten": "Sản xuất BLINDBOX",
+"kv": "Sản xuất BLINDBOX",
+"nguon": "KiotViet",
+"sdt": "0382368625",
+"zalo": true,
+"ghiChu": ""
+},
+{
+"ma": "VG",
+"ten": "Vũ Gia (sửa, bảo trì máy)",
+"kv": "Vũ Gia - Sửa bảo trì máy",
+"nguon": "KiotViet",
+"sdt": "",
+"zalo": false,
+"ghiChu": "SĐT trên PRESS là số tạm"
+}
+],
+"capNhat": "2026-12-28",
+"nguon": "Sheet \"Danh sách nhà cung cấp kho 811\" (PRESS KHO, đọc 28/12/2026)"
+}
