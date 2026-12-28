@@ -42,6 +42,6 @@ Giao diện (26/12): tab Lên đơn / Đơn đang chạy / Danh mục mã / Danh
 ## Đang dở
 - 23 mã (túi quà TQ-*, túi zip đỏ TZD*, ZIPHL030) chưa nạp db: auto mode chặn vì app đang công khai. Chờ anh duyệt / tắt công khai.
 - App public → ai có link (đăng nhập) đọc được đơn, giá, NCC, số Zalo KTT trong `ui/zalo`. Đã đề xuất tắt chia sẻ.
-- Đã nạp 11 số Zalo NCC (di động thật) vào danh bạ riêng. 21 NCC còn lại chưa có Zalo (số tạm, số bàn, hoặc không có số), trong đó có Zador, Gutamo, Bài 368 → anh nhập ở tab Danh bạ.
+- Đã nạp 11 số Zalo NCC (di động thật) vào danh bạ riêng. 23 NCC còn lại chưa có Zalo (13 số tạm, 2 số bàn, 1 số lạ 0317…, 7 NCC PRESS không có số), trong đó có Zador, Gutamo, Bài 368 → anh nhập ở tab Danh bạ.
 - Đề xuất chờ chọn: quy cách thùng · mức tồn tối thiểu.
 - Đơn Zador đã nhận 24/12 (PN001010, 8.013.600đ). Đơn nháp rỗng mxqbbkd2, mxr18oz8 có thể xoá. `dayquaitui-Do` giá 0 cần kiểm.
