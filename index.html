@@ -16,7 +16,7 @@ button,.btn{cursor:pointer;font-weight:600;font-size:15px;border:1px solid var(-
 :focus-visible{outline:2px solid var(--brick);outline-offset:2px}
 small,.mut{color:var(--mut)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.nccinfo{font-size:12.5px;color:var(--mut);margin:4px 0 2px}.nccinfo b{color:var(--ink)}.nccinfo .ok{color:var(--ok);font-weight:600}</style></head><body>
+.nccinfo{font-size:12.5px;color:var(--mut);margin:4px 0 2px}.nccinfo b{color:var(--ink)}.nccinfo .ok{color:var(--ok);font-weight:600}#p-dm #cg{position:sticky;top:var(--th,104px);z-index:3;background:var(--bg);padding:8px 0;margin:0 0 6px}#p-dm .tbl th{position:sticky;top:calc(var(--th,104px) + var(--cgh,56px));z-index:2;background:var(--pan)}@media(min-width:700px){#p-dm .tbl{overflow:visible}}</style></head><body>
 
 <style>
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
@@ -456,6 +456,7 @@ const copyImg=()=>{if(!o.items.some(r=>num(r.sl))){toast('Chưa có hàng có s�
 ['dragenter','dragover'].forEach(v=>addEventListener(v,e=>{if(tab!=='don'||$('bscan').hidden||![...(e.dataTransfer?.types||[])].includes('Files'))return;e.preventDefault()}));
 addEventListener('drop',e=>{if(tab!=='don'||$('bscan').hidden||!e.dataTransfer?.files?.length)return;e.preventDefault();const fl=[...e.dataTransfer.files].filter(f=>f.type.startsWith('image/'));if(fl.length){imgs=fl.slice(0,6);scanRun()}});
 
+const stk=()=>{const r=document.documentElement.style;r.setProperty('--th',document.querySelector('.top').offsetHeight+'px');r.setProperty('--cgh',($('cg').offsetHeight||56)+'px')};try{const ro=new ResizeObserver(stk);ro.observe(document.querySelector('.top'));ro.observe($('cg'))}catch(e){}addEventListener('resize',stk);
 /* ---------- khởi động ---------- */
 toForm();drawList();drawCat();
 (async()=>{const tm=setTimeout(()=>{if(!db)$('sv').textContent='Đang dùng dữ liệu trên máy này'},10000);
