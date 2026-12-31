@@ -64,7 +64,7 @@ main{max-width:1280px;margin:0 auto;padding:14px max(3vw,12px) 40px}
 <div class="sug" id="sug" hidden></div>
 </div>
 <p class="hint">Gõ luôn số lượng cũng được: <b>6*6*10 2k</b> rồi Enter. SL ghi "2k" = 2.000.</p>
-<div class="qtools"><button id="bpaste">Dán nhiều dòng</button><button id="bscan">Up ảnh phiếu</button><label class="drop" id="drop" title="Kéo ảnh phiếu vào đây, bấm để chọn ảnh, hoặc Ctrl+V"><span>+</span><small>Kéo ảnh<br>vào đây</small></label><input type="file" id="sf" accept="image/*" multiple hidden></div>
+<div class="qtools"><button id="bpaste">Dán nhiều dòng</button><label class="drop" id="drop" title="Kéo ảnh phiếu vào đây, bấm để chọn ảnh, hoặc Ctrl+V"><span>+</span><small>Ảnh phiếu<br>kéo / bấm / Ctrl+V</small></label><input type="file" id="sf" accept="image/*" multiple hidden></div>
 <div class="paste" id="paste" hidden><textarea id="ptxt" placeholder="Mỗi dòng một hàng, vd:&#10;Hộp 6*6*10&#10;Hộp 15*10*5 3k&#10;tdm916 500&#10;số lượng mỗi loại 2k"></textarea><div class="qrow" style="grid-template-columns:1fr auto"><input id="pdq" inputmode="decimal" placeholder="SL cho dòng không ghi số lượng"><button class="pri" id="pgo">Thêm tất cả</button></div><div id="pmsg"></div></div>
 <div id="scan" hidden></div>
 </section>
@@ -418,9 +418,9 @@ const saveBook=async()=>{if(db&&uid){try{await db.doc('data/users/'+uid+'/danhba
 /* ---------- đọc ảnh ---------- */
 let imgs=[],found=[];
 const RULES='Quy ước của kho: viết tay "NxM" (vd 9x16) hoặc "tdm916" = túi dán miệng loại 100g; "tdm30" = túi 30x42. Hộp gọi theo kích thước, thứ tự số tuỳ ý (6*6*10 = 10x6x6). Sleeve/bọc bài theo kích thước mm (65x90 xấp 100). "2k" = 2000.';
-$('bscan').addEventListener('click',()=>$('sf').click());
+
 $('sf').addEventListener('change',e=>{imgs=[...e.target.files].filter(f=>f.type.startsWith('image/')).slice(0,6);if(imgs.length)scanRun()});
-addEventListener('paste',e=>{if(tab!=='don'||$('bscan').hidden||e.target.closest?.('#o-todo'))return;const fl=[...(e.clipboardData?.files||[])].filter(f=>f.type.startsWith('image/'));if(fl.length){imgs=fl.slice(0,6);scanRun()}});
+addEventListener('paste',e=>{if(tab!=='don'||e.target.closest?.('#o-todo'))return;const fl=[...(e.clipboardData?.files||[])].filter(f=>f.type.startsWith('image/'));if(fl.length){imgs=fl.slice(0,6);scanRun()}});
 const scanRun=async()=>{const sm=await window.claude?.use('sample');const box=$('scan');box.hidden=false;if(!sm){box.innerHTML='<p class="bad">Không gọi được Claude ở đây.</p>';return}
 box.innerHTML='<p class="hint">Đang đọc '+imgs.length+' ảnh…</p>';const list=cat.map(c=>c.ma+' | '+c.ten+' | '+(c.goTat||[]).join(', ')).join('\n');
 try{const r=await sm.json('Đọc ảnh phiếu/tin nhắn đặt hàng (thường viết tay) của kho The KAS, chuyển thành mã KiotViet.\n'+RULES+'\nDanh mục (mã | tên | gõ tắt):\n'+list+'\nMỗi dòng hàng trả: doc (chữ như trong ảnh), ma (mã khớp nhất trong danh mục, rỗng nếu không có), sl (số), chac (true/false). Có tên NCC thì trả ncc. Không bịa. Chỉ trả JSON {"ncc":"","items":[{"doc":"","ma":"","sl":0,"chac":true}]}.',{images:imgs,modelTier:'default'});
@@ -454,8 +454,8 @@ const copyImg=()=>{if(!o.items.some(r=>num(r.sl))){toast('Chưa có hàng có s�
 
 /* ---------- kéo thả ảnh ---------- */$('drop').addEventListener('click',e=>{e.preventDefault();$('sf').click()});['dragenter','dragover'].forEach(v=>$('drop').addEventListener(v,()=>$('drop').classList.add('ov')));['dragleave','drop'].forEach(v=>$('drop').addEventListener(v,()=>$('drop').classList.remove('ov')));
 
-['dragenter','dragover'].forEach(v=>addEventListener(v,e=>{if(tab!=='don'||$('bscan').hidden||![...(e.dataTransfer?.types||[])].includes('Files'))return;e.preventDefault()}));
-addEventListener('drop',e=>{if(tab!=='don'||$('bscan').hidden||!e.dataTransfer?.files?.length)return;e.preventDefault();const fl=[...e.dataTransfer.files].filter(f=>f.type.startsWith('image/'));if(fl.length){imgs=fl.slice(0,6);scanRun()}});
+['dragenter','dragover'].forEach(v=>addEventListener(v,e=>{if(tab!=='don'||![...(e.dataTransfer?.types||[])].includes('Files'))return;e.preventDefault()}));
+addEventListener('drop',e=>{if(tab!=='don'||!e.dataTransfer?.files?.length)return;e.preventDefault();const fl=[...e.dataTransfer.files].filter(f=>f.type.startsWith('image/'));if(fl.length){imgs=fl.slice(0,6);scanRun()}});
 
 const stk=()=>{const r=document.documentElement.style;r.setProperty('--th',document.querySelector('.top').offsetHeight+'px');r.setProperty('--cgh',($('cg').offsetHeight||56)+'px')};try{const ro=new ResizeObserver(stk);ro.observe(document.querySelector('.top'));ro.observe($('cg'))}catch(e){}addEventListener('resize',stk);
 /* ---------- khởi động ---------- */
