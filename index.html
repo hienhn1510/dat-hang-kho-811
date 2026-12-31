@@ -16,7 +16,7 @@ button,.btn{cursor:pointer;font-weight:600;font-size:15px;border:1px solid var(-
 :focus-visible{outline:2px solid var(--brick);outline-offset:2px}
 small,.mut{color:var(--mut)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.nccinfo{font-size:12.5px;color:var(--mut);margin:4px 0 2px}.nccinfo b{color:var(--ink)}.nccinfo .ok{color:var(--ok);font-weight:600}#p-dm #cg{position:sticky;top:var(--th,104px);z-index:3;background:var(--bg);padding:8px 0;margin:0 0 6px}#p-dm .tbl th{position:sticky;top:calc(var(--th,104px) + var(--cgh,56px));z-index:2;background:var(--pan)}@media(min-width:700px){#p-dm .tbl{overflow:visible}}</style></head><body>
+.nccinfo{font-size:12.5px;color:var(--mut);margin:4px 0 2px}.nccinfo b{color:var(--ink)}.nccinfo .ok{color:var(--ok);font-weight:600}#p-dm #cg{position:sticky;top:var(--th,104px);z-index:3;background:var(--bg);padding:8px 0;margin:0 0 6px}#p-dm .tbl th{position:sticky;top:calc(var(--th,104px) + var(--cgh,56px));z-index:2;background:var(--pan)}@media(min-width:700px){#p-dm .tbl{overflow:visible}}.drop{display:inline-flex;align-items:center;gap:8px;min-width:120px;height:56px;padding:0 12px;border:2px dashed var(--ln);border-radius:12px;color:var(--mut);cursor:pointer;vertical-align:middle;transition:.15s}.drop span{font-size:28px;line-height:1;font-weight:300}.drop small{font-size:12px;line-height:1.25}.drop:hover,.drop.ov{border-color:var(--brick);color:var(--brick);background:var(--brickbg)}</style></head><body>
 
 <style>
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
@@ -64,7 +64,7 @@ main{max-width:1280px;margin:0 auto;padding:14px max(3vw,12px) 40px}
 <div class="sug" id="sug" hidden></div>
 </div>
 <p class="hint">Gõ luôn số lượng cũng được: <b>6*6*10 2k</b> rồi Enter. SL ghi "2k" = 2.000.</p>
-<div class="qtools"><button id="bpaste">Dán nhiều dòng</button><button id="bscan">Up ảnh phiếu</button><input type="file" id="sf" accept="image/*" multiple hidden></div>
+<div class="qtools"><button id="bpaste">Dán nhiều dòng</button><button id="bscan">Up ảnh phiếu</button><label class="drop" id="drop" title="Kéo ảnh phiếu vào đây, bấm để chọn ảnh, hoặc Ctrl+V"><span>+</span><small>Kéo ảnh<br>vào đây</small></label><input type="file" id="sf" accept="image/*" multiple hidden></div>
 <div class="paste" id="paste" hidden><textarea id="ptxt" placeholder="Mỗi dòng một hàng, vd:&#10;Hộp 6*6*10&#10;Hộp 15*10*5 3k&#10;tdm916 500&#10;số lượng mỗi loại 2k"></textarea><div class="qrow" style="grid-template-columns:1fr auto"><input id="pdq" inputmode="decimal" placeholder="SL cho dòng không ghi số lượng"><button class="pri" id="pgo">Thêm tất cả</button></div><div id="pmsg"></div></div>
 <div id="scan" hidden></div>
 </section>
@@ -452,7 +452,8 @@ const row=(v,b)=>{g.font=(b?'700 ':'')+'15px '+FT;v.forEach((s2,i)=>{g.textAlign
 row(['Hàng','SL','Đơn giá','Thành tiền'],1);rows.forEach(r=>row([(r.ten||r.ma)+(r.ma&&r.ten?' ('+r.ma+')':''),nf(num(r.sl))+' '+(r.dvt||''),vnd(num(r.gia)),vnd(num(r.sl)*num(r.gia))]));y+=6;row(['Trước thuế','','',vnd(t.pre)]);row(['Thuế GTGT '+o.vat+'%','','',vnd(t.vat)]);y+=8;g.font='800 22px '+FT;g.fillStyle='#bf4526';g.fillText('Tổng thanh toán',P,y);g.textAlign='right';g.fillText(vnd(t.sum),W-P,y);g.textAlign='left';return c};
 const copyImg=()=>{if(!o.items.some(r=>num(r.sl))){toast('Chưa có hàng có số lượng');return}const c=drawImg(),p=new Promise(r=>c.toBlob(r,'image/png')),bad=()=>$('imgst').textContent='Không chép tự động được – chuột phải vào ảnh, chọn Sao chép hình ảnh.';$('imgp').src=c.toDataURL('image/png');$('imgp').hidden=false;try{navigator.clipboard.write([new ClipboardItem({'image/png':p})]).then(()=>{$('imgst').textContent='Đã chép ảnh – mở Zalo và Ctrl+V.'},bad)}catch(x){bad()}};
 
-/* ---------- kéo thả ảnh ---------- */
+/* ---------- kéo thả ảnh ---------- */$('drop').addEventListener('click',e=>{e.preventDefault();$('sf').click()});['dragenter','dragover'].forEach(v=>$('drop').addEventListener(v,()=>$('drop').classList.add('ov')));['dragleave','drop'].forEach(v=>$('drop').addEventListener(v,()=>$('drop').classList.remove('ov')));
+
 ['dragenter','dragover'].forEach(v=>addEventListener(v,e=>{if(tab!=='don'||$('bscan').hidden||![...(e.dataTransfer?.types||[])].includes('Files'))return;e.preventDefault()}));
 addEventListener('drop',e=>{if(tab!=='don'||$('bscan').hidden||!e.dataTransfer?.files?.length)return;e.preventDefault();const fl=[...e.dataTransfer.files].filter(f=>f.type.startsWith('image/'));if(fl.length){imgs=fl.slice(0,6);scanRun()}});
 
