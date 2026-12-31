@@ -64,7 +64,7 @@ main{max-width:1280px;margin:0 auto;padding:14px max(3vw,12px) 40px}
 <div class="sug" id="sug" hidden></div>
 </div>
 <p class="hint">Gõ luôn số lượng cũng được: <b>6*6*10 2k</b> rồi Enter. SL ghi "2k" = 2.000.</p>
-<div class="qtools"><button id="bpaste">Dán nhiều dòng</button><button id="bscan" hidden>Đọc ảnh phiếu</button><input type="file" id="sf" accept="image/*" multiple hidden></div>
+<div class="qtools"><button id="bpaste">Dán nhiều dòng</button><button id="bscan">Up ảnh phiếu</button><input type="file" id="sf" accept="image/*" multiple hidden></div>
 <div class="paste" id="paste" hidden><textarea id="ptxt" placeholder="Mỗi dòng một hàng, vd:&#10;Hộp 6*6*10&#10;Hộp 15*10*5 3k&#10;tdm916 500&#10;số lượng mỗi loại 2k"></textarea><div class="qrow" style="grid-template-columns:1fr auto"><input id="pdq" inputmode="decimal" placeholder="SL cho dòng không ghi số lượng"><button class="pri" id="pgo">Thêm tất cả</button></div><div id="pmsg"></div></div>
 <div id="scan" hidden></div>
 </section>
@@ -471,7 +471,7 @@ try{const u=await window.claude?.use('user');uid=u?await u.id():null}catch(e){ui
 if(db&&uid){let first=true;const bkIdle=()=>!$('bk').contains(document.activeElement);
 db.doc('data/users/'+uid+'/danhba').onSnapshot(s=>{if(s.metadata?.fromCache&&!s.exists)return;const pm=s.exists?(s.data().map||{}):{};const nb=Object.assign({},book,pm);const dif=first&&Object.keys(nb).some(k=>nb[k]&&pm[k]!==nb[k]);book=nb;try{localStorage.setItem('kas811-book',JSON.stringify(book))}catch(e){}calc();if(tab==='db'&&bkIdle())drawBook();if(dif&&!s.metadata?.fromCache)saveBook();if(!s.metadata?.fromCache)first=false},()=>{});
 db.doc('data/users/'+uid+'/ncc').onSnapshot(s=>{if(!s.exists)return;nccL=(s.data().list||[]).map(x=>Object.assign({},x));try{localStorage.setItem('kas811-ncc',JSON.stringify(nccL))}catch(e){}calc();drawList();if(tab==='db'&&bkIdle())drawBook()},()=>{})}
-try{const sm=await window.claude?.use('sample');if(sm&&(await sm.limits()).images)$('bscan').hidden=false}catch(e){}
+
 try{const d=await window.claude?.use('desktop');const s=await d?.install?.state();if(s==='available'){$('inst').hidden=false;$('inst').onclick=()=>d.install.request()}}catch(e){}})();
 }
 </script>
